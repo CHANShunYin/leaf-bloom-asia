@@ -1,29 +1,83 @@
-# Leaf & Bloom Asia
+# Leaf & Bloom Asia: A Bilingual English–Traditional Chinese Plant-Name Corpus Explorer
 
-## A bilingual, interactive field guide to common plants of Asia
+**葉間亞洲：英繁植物名稱雙語語料探索器**
 
-Leaf & Bloom Asia is a bilingual English–Traditional Chinese field guide to 1,800 plant species commonly observed across Asia. It brings English, Chinese, and scientific names together with real photographs, identifying clues, regional evidence, and seasonal observation activity.
+A bilingual digital field guide and interactive corpus explorer covering plants commonly observed across Asia and nearby regions. The project combines a searchable photographic field guide with a reproducible 500-entry research sample examining how English and Traditional Chinese plant names correspond.
 
-Visitors can search and filter the collection, explore an interactive map and themed trails, compare similar species, practise through a photo quiz with spaced review, listen to plant descriptions, and record sightings in a private field journal. A Review Desk supports corpus checking with approve/flag decisions, quality ratings, notes, and CSV export. The Corpus Lab explores the fixed-seed 500-entry research sample through a linked term-length scatterplot, naming-strategy treemap, bilingual component network, and sortable explorer table; its controls share URL state and its interface switches between English and Traditional Chinese. Photos without a verified reusable licence are removed; a Credits page and complete CSV register record photographers, licences and other acknowledgements.
+## Live website
 
-The project aims to make botany more approachable to non-specialists while keeping evidence limits visible. “Common” means frequently observed in iNaturalist records, not ecologically abundant.
+- **Website:** https://chanshunyin.github.io/leaf-bloom-asia/
+- **Corpus Lab:** https://chanshunyin.github.io/leaf-bloom-asia/corpus.html
+- **Review Desk:** https://chanshunyin.github.io/leaf-bloom-asia/review.html
+- **Learning Report:** https://chanshunyin.github.io/leaf-bloom-asia/report.html
+- **Codebook:** https://chanshunyin.github.io/leaf-bloom-asia/codebook.html
+- **AI Use Declaration:** https://chanshunyin.github.io/leaf-bloom-asia/ai-use.html
+- **Credits & Acknowledgements:** https://chanshunyin.github.io/leaf-bloom-asia/credits.html
 
-## Live links after deployment
+## Main features
 
-- Website: `https://chanshunyin.github.io/leaf-bloom-asia/`
-- Corpus Lab: `https://chanshunyin.github.io/leaf-bloom-asia/corpus.html`
-- Review desk: `https://chanshunyin.github.io/leaf-bloom-asia/review.html`
-- Credits & acknowledgements: `https://chanshunyin.github.io/leaf-bloom-asia/credits.html`
-- Repository: `https://github.com/CHANShunYin/leaf-bloom-asia`
+- Searchable and filterable bilingual plant field guide
+- 1,800 regional plant records and reusable credited photographs
+- Interactive regional map, themed trails, quiz, journal and comparison tools
+- Corpus explorer with search, category and verification filters
+- Sortable data table, entry details and CSV export
+- Three linked visualisations:
+  - Term-Length Scatterplot
+  - Naming-Strategy Treemap
+  - Bilingual Name-Component Network
+- Shareable search and filter state in the URL
+- English / Traditional Chinese interface switch
+- Review Desk and reusable photo-credit register
 
-Replace both placeholders only after the GitHub Actions deployment succeeds.
+## Corpus
 
-## Sources
+- Frozen frame: 1,800 plant records
+- Sample: 500 entries
+- Sampling seed: 2026
+- Required fields: `source_text`, `target_text`, `source`, `category` and `human_checked`
+- Manual review: 51 checked entries, with 9 reported errors
+- Codebook: five categories, version 1.1
+- Both reviewer-suggested name corrections are integrated into the processed CSV
 
-- iNaturalist Asia research-grade observations, taxon photographs, and place checklists
-- Wikidata labels and aliases
-- Wikipedia summaries licensed under CC BY-SA
-- Natural Earth country geometry
-- OpenCC for Traditional Chinese normalization
+The canonical corpus is available at:
 
-Data snapshot: 26 November 2026.
+`data/processed/corpus_500_en_zh_hant.csv`
+
+## Repository structure
+
+- `site/` — static website published to GitHub Pages
+- `data/processed/` — processed corpus and metadata
+- `*.py` — collection, validation and corpus-building scripts
+- `presentation/` — presentation and test files
+- `.github/workflows/deploy-pages.yml` — automatic GitHub Pages deployment
+
+## Run locally
+
+From the repository root:
+
+```powershell
+python -m http.server 8765 --directory site
+```
+
+Then open:
+
+`http://127.0.0.1:8765/index.html`
+
+## Sources and credits
+
+- iNaturalist contributors: taxon names, observations, place checklists and photographs
+- Wikidata: linked identifiers, labels and aliases
+- Wikipedia/Wikimedia contributors: adapted descriptions under CC BY-SA
+- Natural Earth: public-domain map geometry
+- OpenCC: Chinese normalization tooling
+
+Photographs without a verified reusable licence were removed. Individual photographer credits and licence codes are displayed with the retained images and listed in:
+
+`site/data/photo-credits.csv`
+
+See the [Credits page](https://chanshunyin.github.io/leaf-bloom-asia/credits.html) for the full reuse policy and acknowledgements.
+
+## Project context
+
+Course: Translation Technology in the Age of AI (2026R1)  
+Department of Translation, The Chinese University of Hong Kong
