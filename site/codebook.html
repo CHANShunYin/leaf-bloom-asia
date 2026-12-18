@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Five-category bilingual codebook for classifying English and Traditional Chinese plant-name correspondences."
+    />
+    <title>Codebook · Leaf & Bloom Asia</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <script src="project-docs.js?v=20261218-14" defer></script>
+  </head>
+  <body
+    data-title-en="Codebook · Leaf & Bloom Asia"
+    data-title-zh="分類準則 · 葉間亞洲"
+  >
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Leaf and Bloom Asia home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small>雙語植物名稱語料庫</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-en="Explorer" data-zh="植物探索">Explorer</a>
+        <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a href="review.html" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to night garden">☾</button>
+      </div>
+    </header>
+
+    <nav class="project-doc-links" aria-label="Project documents">
+      <span data-en="Project pages" data-zh="專題頁面">Project pages</span>
+      <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+      <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+      <a href="codebook.html" aria-current="page" data-en="Codebook" data-zh="分類準則">Codebook</a>
+      <a href="ai-use.html" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</a>
+      <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+    </nav>
+
+    <main class="doc-main">
+      <header class="doc-hero">
+        <div class="doc-hero-copy">
+          <p class="eyebrow" data-en="Coding scheme" data-zh="編碼方案">Coding scheme</p>
+          <h1 data-en="Codebook for cross-linguistic plant names" data-zh="跨語言植物名稱分類準則">Codebook for cross-linguistic plant names</h1>
+          <p
+            data-en="A five-category coding scheme for comparing English and Traditional Chinese plant names as documented naming correspondences."
+            data-zh="以五類編碼架構比較英文與繁體中文植物名稱，把它們視為有來源紀錄的跨語言命名對應。"
+          >A five-category coding scheme for comparing English and Traditional Chinese plant names as documented naming correspondences.</p>
+        </div>
+        <div class="doc-hero-note">
+          <span data-en="Version 1.1 · 2026-12-18" data-zh="版本 1.1 · 2026-12-18">Version 1.1 · 2026-12-18</span>
+        </div>
+      </header>
+
+      <div class="doc-layout">
+        <aside class="doc-sidebar" aria-label="Codebook contents">
+          <strong data-en="Codebook contents" data-zh="準則目錄">Codebook contents</strong>
+          <a href="#scope" data-href-en="#scope" data-href-zh="#scope-zh" data-en="Scope" data-zh="適用範圍">Scope</a>
+          <a href="#coding-unit" data-href-en="#coding-unit" data-href-zh="#coding-unit-zh" data-en="Coding unit" data-zh="編碼單位">Coding unit</a>
+          <a href="#categories" data-href-en="#categories" data-href-zh="#categories-zh" data-en="Categories" data-zh="類別">Categories</a>
+          <a href="#worked-examples" data-href-en="#worked-examples" data-href-zh="#worked-examples-zh" data-en="Worked cases" data-zh="個案速查">Worked cases</a>
+          <a href="#workflow" data-href-en="#workflow" data-href-zh="#workflow-zh" data-en="Coding workflow" data-zh="編碼流程">Coding workflow</a>
+          <a href="#change-log" data-href-en="#change-log" data-href-zh="#change-log-zh" data-en="Change log" data-zh="變更紀錄">Change log</a>
+          <a href="#references" data-href-en="#references" data-href-zh="#references-zh" data-en="References" data-zh="參考文獻">References</a>
+        </aside>
+
+        <article class="doc-content">
+          <div data-lang-block="en">
+            <section class="doc-section" id="scope">
+              <h2>Scope</h2>
+              <p>
+                This codebook classifies the visible relationship between an English plant common
+                name and its Traditional Chinese counterpart. It does not claim that the Chinese name
+                was historically translated from English. The pair is treated as a documented
+                cross-linguistic naming correspondence for the same taxonomic concept.
+              </p>
+              <div class="doc-callout">
+                <strong>Review record for this version</strong>
+                <p>
+                  Version 1.0 was applied during the manual review of <strong>51 entries</strong>:
+                  24 from the fixed-seed audit subset and 27 additional entries selected during
+                  randomised scrolling and clicking. The student revised <strong>7 categories</strong>
+                  and flagged <strong>2 names</strong> for correction, giving the reported
+                  <strong>9 errors out of 51 (17.6%)</strong>. The category definitions and decision
+                  order were retained at that stage. Version 1.1 rewrites the five category
+                  descriptions in the student's own words; the full history remains in the change
+                  log below.
+                </p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="coding-unit">
+              <h2>Coding unit</h2>
+              <p>
+                The coding unit is one bilingual plant term pair: <code>source_text</code> is the
+                English common name and <code>target_text</code> is the Traditional Chinese name.
+                The accepted scientific name is metadata used to verify that both names refer to the
+                same taxon.
+              </p>
+              <p>
+                Code only after confirming taxonomic identity. If the names cannot be linked
+                confidently, use category 05 (“Unclear or unresolved”) rather than
+                forcing a strategy label.
+              </p>
+            </section>
+
+            <section class="doc-section" id="categories">
+              <h2>Categories</h2>
+              <p>
+                The five categories are mutually exclusive. Apply them in the decision order
+                below and stop at the first match; this prevents a single interesting name
+                from receiving two labels.
+              </p>
+              <div class="doc-callout">
+                <strong>Decision order</strong>
+                <ol>
+                  <li>Confirm a clean one-to-one, taxon-linked pair; if not, use <strong>05</strong>.</li>
+                  <li>Check whether the Chinese form demonstrably imitates a spoken donor form; if yes, use <strong>04</strong>.</li>
+                  <li>Check whether metaphor, personification, or cultural association motivates the pairing; if yes, use <strong>03</strong>.</li>
+                  <li>If descriptive wording survives, use <strong>01</strong> when a cue is shared and <strong>02</strong> when the emphasis changes.</li>
+                  <li>If no transparent bridge remains after those checks, use <strong>05</strong> provisionally.</li>
+                </ol>
+              </div>
+
+              <article class="category-card" id="category-01">
+                <div class="category-card-header">
+                  <span class="category-number">01</span>
+                  <div>
+                    <h3>Direct &amp; descriptive</h3>
+                    <p>
+                      When it's clear both CN and EN names describe the same plant, and they share
+                      the same cues like colour, habitat or direct translation phrasing, etc.
+                    </p>
+                  </div>
+                </div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>Theory source</strong><p>Vinay &amp; Darbelnet (1958/1995) on literal translation and calque; Nida (1964) on formal correspondence.</p></div>
+                  <div class="category-detail"><strong>Decision rule</strong><p>After rules 05, 04, and 03: code 01 when a content cue is shared and no contradictory main descriptor appears. A classifier such as 樹, 草, or 花 alone is not enough.</p></div>
+                  <div class="category-detail"><strong>Positive examples</strong><p><span class="example-pair">White clover → 白花三葉草</span><br />White is retained as 白; clover is expanded into a descriptive three-leaf herb.<br /><br /><span class="example-pair">Prickly Wild Rose → 刺薔薇</span><br />Prickly corresponds to 刺, and rose is retained as the plant head 薔薇.</p></div>
+                  <div class="category-detail"><strong>Negative example</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />Neither paper nor mulberry survives as a transparent Chinese component; 樹 is only a general classifier, so this belongs in 05.</p></div>
+                  <div class="category-detail"><strong>Boundary case</strong><p><span class="example-pair">Scots pine → 歐洲赤松</span><br />Both names are descriptive, but Scots becomes the broader Europe and Chinese adds red-pine colour. The framing changes, so code 02 rather than 01.</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-02">
+                <div class="category-card-header">
+                  <span class="category-number">02</span>
+                  <div>
+                    <h3>Reframed, but still descriptive</h3>
+                    <p>
+                      Both names describe the plant, but the main cues do not match: e.g. different
+                      plant features are highlighted in both names, or either one becomes more
+                      detailed than its equivalent.
+                    </p>
+                  </div>
+                </div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>Theory source</strong><p>Vinay &amp; Darbelnet’s modulation; Newmark (1988) on descriptive equivalent and semantic adjustment.</p></div>
+                  <div class="category-detail"><strong>Decision rule</strong><p>Code 02 when both sides contain an identifiable descriptive cue, but no main cue matches (which would give 01). Record the English cue and the Chinese cue separately.</p></div>
+                  <div class="category-detail"><strong>Positive examples</strong><p><span class="example-pair">White beggarticks → 大花咸豐草</span><br />English selects flower colour (white); Chinese selects flower size (large-flowered).<br /><br /><span class="example-pair">Creeping woodsorrel → 黃花酢醬草</span><br />English highlights habit (creeping); Chinese highlights yellow flowers.<br /><br /><span class="example-pair">Tridax daisy → 長柄菊</span><br />English labels a daisy-like flower; Chinese foregrounds a long stalk and a chrysanthemum-like flower.</p></div>
+                  <div class="category-detail"><strong>Negative example</strong><p><span class="example-pair">White clover → 白花三葉草</span><br />The main colour cue is preserved as white → 白, so use 01.</p></div>
+                  <div class="category-detail"><strong>Boundary case</strong><p><span class="example-pair">Scots pine → 歐洲赤松</span><br />Geographic and colour adjustments make this a reframing (02), not an opaque pair (05), because both names still describe the plant transparently.</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-03">
+                <div class="category-card-header">
+                  <span class="category-number">03</span>
+                  <div>
+                    <h3>Figurative or culturally motivated</h3>
+                    <p>
+                      Think of this as motivated imagery. At least one name works through metaphors,
+                      human- or animal-like features, or any cultural symbols. The other name echoes,
+                      shifts or replaces the image.
+                    </p>
+                  </div>
+                </div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>Theory source</strong><p>Lakoff &amp; Johnson (1980) on conceptual metaphor; Newmark (1988) on cultural equivalent and semantic translation.</p></div>
+                  <div class="category-detail"><strong>Decision rule</strong><p>After rule 04: code 03 when a nonliteral image or culturally specific association is supported by the name or a source commentary. A different image still counts if it performs the same motivating function.</p></div>
+                  <div class="category-detail"><strong>Positive examples</strong><p><span class="example-pair">Sensitive Plant → 含羞草</span><br />Both names personify the leaf response as sensitivity or shyness.<br /><br /><span class="example-pair">Firecracker plant → 炮竹紅</span><br />Both use the firecracker image and red colour cue.<br /><br /><span class="example-pair">Poinsettia → 聖誕紅</span><br />English preserves an eponym; Chinese re-motivates the plant through Christmas and red colour.</p></div>
+                  <div class="category-detail"><strong>Negative example</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />There is no documented image or cultural substitution connecting the visible forms; keep it in 05 until a source supports a figurative link.</p></div>
+                  <div class="category-detail"><strong>Boundary case</strong><p><span class="example-pair">Snake Plant → 虎尾蘭</span><br />English uses a snake image while Chinese uses tiger-tail imagery. The image changes, but both are figurative and descriptive of appearance, so code 03.</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-04">
+                <div class="category-card-header">
+                  <span class="category-number">04</span>
+                  <div>
+                    <h3>Phonetic (sound-based) or hybrid loan</h3>
+                    <p>
+                      The CN name imitates the sound of an EN, Latin or “historically transmitted
+                      donor word”, either as a phonetic loan OR as a combo of both sound
+                      approximation plus a CN word unit like 樹 or 花.
+                    </p>
+                  </div>
+                </div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>Theory source</strong><p>Vinay &amp; Darbelnet on borrowing; Catford (1965) on phonological translation; Newmark on transference.</p></div>
+                  <div class="category-detail"><strong>Decision rule</strong><p>Code 04 when syllable resemblance plus an etymology or dictionary source supports a loan. Record the donor form; do not infer borrowing from one shared character or from modern spelling alone.</p></div>
+                  <div class="category-detail"><strong>Positive examples</strong><p><span class="example-pair">Coffee → 咖啡樹</span><br />咖啡 approximates the international/English form, and 樹 adds a semantic classifier: a hybrid loan.<br /><br /><span class="example-pair">cacao tree → 可可樹</span><br />可可 approximates cacao; 樹 marks the plant as a tree.</p></div>
+                  <div class="category-detail"><strong>Negative example</strong><p><span class="example-pair">Orange Jasmine → 月橘</span><br />There is no sound imitation of “orange jasmine”; do not code a semantic or conventional name as a phonetic loan.</p></div>
+                  <div class="category-detail"><strong>Boundary case</strong><p><span class="example-pair">Horse Mint → 歐薄荷</span><br />薄荷 has a historical loan background, but this pair is not a fresh transcription of English “mint”; horse is replaced by European. Treat the inherited element as background and code the modifier shift as 02. For a candidate such as <span class="example-pair">Tamarind → 羅望子</span>, use 04 only if an etymological source confirms the donor form; otherwise use 05.</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-05">
+                <div class="category-card-header">
+                  <span class="category-number">05</span>
+                  <div>
+                    <h3>Unclear or unresolved</h3>
+                    <p>
+                      Names that do not have a clean name pair, or perhaps a confirmed pair that
+                      does not fit into the descriptive, figurative, cultural or phonetic
+                      categories. This category covers both unresolved alignments AND established
+                      but rather unclear naming conventions.
+                    </p>
+                  </div>
+                </div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>Theory source</strong><p>Sager (1990) on concept-oriented terminology and validation; Toury (1995) on accepted conventional correspondences; McEnery &amp; Hardie (2012) on corpus annotation quality and consistency.</p></div>
+                  <div class="category-detail"><strong>Decision rule</strong><p>Use 05 after 04, 03, 01, and 02 fail, or immediately when source_text and target_text are not a clean one-to-one pair for the same verified taxon. Record “unresolved alignment” or “opaque convention” in the note; mark confidence low when absence from the cue list is the only evidence.</p></div>
+                  <div class="category-detail"><strong>Positive examples</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />A documented pair for the same tree whose modern forms share no transparent descriptive components: an opaque convention.<br /><br /><span class="example-pair">common hibiscus → 木槿</span><br />Both are established names for the same plant; the Chinese form is not a transparent mirror of “common hibiscus”.<br /><br /><span class="example-pair">Potato-smell → 小果葉下珠、多花油柑、爛頭砵</span><br />One English string is aligned to three Chinese names: an unresolved alignment.<br /><br /><span class="example-pair">Jungle Rice → 芒稷 (光頭稗)</span><br />A parenthetical alternative remains inside the target field.</p></div>
+                  <div class="category-detail"><strong>Negative example</strong><p><span class="example-pair">Coffee → 咖啡樹</span><br />Despite the mixed phonetic–semantic form, the pair is a clean one-to-one alignment, so code 04.</p></div>
+                  <div class="category-detail"><strong>Boundary case</strong><p><span class="example-pair">Elephant’s Ear → 血桐</span><br />The English name suggests an ear-shaped leaf, but the Chinese name’s possible blood/paulownia motivation is not documented. Do not invent a figurative bridge: provisional 05, low confidence, with a note to check local naming sources. Likewise, <span class="example-pair">Red Azalea → 映山紅 , 紅杜鵑, 唐杜鵑</span> exposes a three-name list: keep it in 05 until one authoritative primary name is selected and the others move to aliases.</p></div>
+                </div>
+              </article>
+
+            </section>
+
+            <section class="doc-section" id="worked-examples">
+              <h2>Worked cases</h2>
+              <table class="doc-table">
+                <thead><tr><th>Pair (English → Traditional Chinese)</th><th>Category</th><th>Why this category applies</th></tr></thead>
+                <tbody>
+                  <tr><td>White clover → 白花三葉草</td><td>01</td><td>White is retained as 白; the plant head is descriptively expanded.</td></tr>
+                  <tr><td>Prickly Wild Rose → 刺薔薇</td><td>01</td><td>Prickly → 刺 is shared and rose → 薔薇 is retained.</td></tr>
+                  <tr><td>White beggarticks → 大花咸豐草</td><td>02</td><td>White colour is replaced by large-flower emphasis.</td></tr>
+                  <tr><td>Creeping woodsorrel → 黃花酢醬草</td><td>02</td><td>Creeping habit is replaced by yellow-flower description.</td></tr>
+                  <tr><td>Tridax daisy → 長柄菊</td><td>02</td><td>Daisy label shifts to long-stalk chrysanthemum description.</td></tr>
+                  <tr><td>Scots pine → 歐洲赤松</td><td>02</td><td>Scots becomes Europe and red-pine colour is foregrounded.</td></tr>
+                  <tr><td>Sensitive Plant → 含羞草</td><td>03</td><td>Both names personify touch-sensitivity as shyness or feeling.</td></tr>
+                  <tr><td>Firecracker plant → 炮竹紅</td><td>03</td><td>Firecracker imagery and red colour persist.</td></tr>
+                  <tr><td>Snake Plant → 虎尾蘭</td><td>03</td><td>Animal imagery shifts from snake to tiger tail; both are figurative.</td></tr>
+                  <tr><td>Poinsettia → 聖誕紅</td><td>03</td><td>An eponym is replaced by Christmas-red cultural framing.</td></tr>
+                  <tr><td>Paper mulberry → 構樹</td><td>05</td><td>No transparent shared description, image, or sound in the modern pair.</td></tr>
+                  <tr><td>common hibiscus → 木槿</td><td>05</td><td>Established taxonomic correspondence with an opaque Chinese form.</td></tr>
+                  <tr><td>Elephant’s Ear → 血桐</td><td>05*</td><td>Provisional: do not assume blood/sap motivation without a naming source.</td></tr>
+                  <tr><td>Coffee Senna → 望江南</td><td>05*</td><td>Provisional: possible literary association is not documented in this record.</td></tr>
+                  <tr><td>Coffee → 咖啡樹</td><td>04</td><td>Phonetic 咖啡 + semantic classifier 樹.</td></tr>
+                  <tr><td>cacao tree → 可可樹</td><td>04</td><td>Phonetic 可可 + semantic classifier 樹.</td></tr>
+                  <tr><td>Tamarind → 羅望子</td><td>04*</td><td>Candidate historical loan; verify donor form in an etymological source before final coding.</td></tr>
+                  <tr><td>Potato-smell → 小果葉下珠、多花油柑、爛頭砵</td><td>05</td><td>One English label maps to three Chinese alternatives.</td></tr>
+                  <tr><td>Jungle Rice → 芒稷 (光頭稗)</td><td>05</td><td>Target field keeps a parenthetical alternative.</td></tr>
+                  <tr><td>Red Azalea → 映山紅 , 紅杜鵑, 唐杜鵑</td><td>05</td><td>Target field is a comma-separated list of three names.</td></tr>
+                </tbody>
+              </table>
+              <p><small>* = a boundary label to check before using the distribution as a research finding.</small></p>
+            </section>
+
+            <section class="doc-section" id="workflow">
+              <h2>Coding workflow</h2>
+              <ol>
+                <li>Open the linked iNaturalist taxon and confirm that both names identify the same plant; check Wikidata or a flora source when the Chinese label is unexpected.</li>
+                <li>Copy the primary English and Chinese strings without silently cleaning them. If either field bundles alternatives, record 05 and log the normalisation decision.</li>
+                <li>Apply the decision order: alignment check (unresolved → 05), then 04 → 03 → 01/02, with 05 as the residual category. Write one short note pointing to the cue, image, donor form, or missing evidence.</li>
+                <li>Pilot-code 20–30 entries. Re-read them in a different order and list every disagreement or difficult boundary; revise this codebook before coding the remaining entries.</li>
+                <li>Check entries against their original source pages. Change <code>human_checked</code> from <code>no</code> to <code>yes</code> only after checking names, category, and note; record errors found and corrections made. The completed audit contains 51 checked entries: 24 from the fixed-seed subset and 27 additional random-browsing entries.</li>
+                <li>Add a dated row here for every definition, decision-rule, or example change. Never overwrite an earlier row: the log is evidence of how the scheme became reliable.</li>
+              </ol>
+              <div class="doc-callout">
+                <strong>Completed manual verification</strong>
+                <p>The manual check contains 51 entries and reports 9 errors (17.6%): 7 category revisions and 2 entries flagged for name correction. The remaining 449 entries retain AI-provisional labels and are displayed as such in the Corpus Lab.</p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="change-log">
+              <h2>Change log</h2>
+              <table class="doc-table">
+                <thead><tr><th>Date</th><th>Version</th><th>Change</th><th>Reason</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-12-12</td><td>0.1</td><td>Initial four-category version: transparent description, reframed description, conventional/opaque, unresolved.</td><td>First AI-assisted framework; not yet piloted by the student.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.2</td><td>Expanded to six categories: separated figurative/cultural naming and phonetic/hybrid loans, and moved unresolved alignments to a quality-control category (06). Added a decision order, second positive examples, a worked-cases table, and provisional labels with confidence and rationale.</td><td>Desk-check against the frozen corpus showed that metaphor/cultural motivation and loan forms needed their own homes, while multi-name target strings were alignment problems rather than translation strategies. This is still an AI-assisted desk revision, not the student’s independent pilot.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.3</td><td>Merged old categories 04 (conventional or opaque correspondence) and 06 (non-equivalent or unresolved alignment) into the new category 05, “Unclear or unresolved correspondence”. Moved phonetic or hybrid loans to category 04 and retained all other categories.</td><td>The student found the distinction between an opaque established pair and an unresolved alignment difficult to apply reliably. Combining them simplifies the residual category while keeping the analytical categories 01–04 distinct.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.4</td><td>Renamed the English category labels: 01 Direct &amp; descriptive; 02 Reframed, but still descriptive; 03 Figurative or culturally motivated; 04 Phonetic (sound-based) or hybrid loan; 05 Unclear or unresolved.</td><td>The student preferred shorter, clearer English labels. Category definitions, numbers, Chinese names, and entry assignments remain unchanged.</td></tr>
+                  <tr><td>2026-12-18</td><td>1.0</td><td>Retained all five categories and decision rules after the completed 51-entry manual check. Recorded 7 student category revisions, 2 names flagged for correction, and 9 reported errors out of 51 (17.6%).</td><td>The coding scheme was tested in use across the completed review set (24 fixed-seed entries plus 27 random-browsing entries); the student retained the five-category structure with no further definition changes.</td></tr>
+                  <tr><td>2026-12-18</td><td>1.1</td><td>Rewrote the descriptions for categories 01–05 in the student's own words, with matching Traditional Chinese descriptions.</td><td>The student replaced the AI-written category definitions with their own wording while retaining the category names, decision rules, examples and coded entries.</td></tr>
+                </tbody>
+              </table>
+              <p>
+                Version 1.1 rewrites the five category descriptions in the student's own words while keeping the coding framework and review results intact. Any later change to a definition, decision rule, or example should be added as a new dated row without deleting earlier entries.
+              </p>
+            </section>
+
+            <section class="doc-section" id="references">
+              <h2>References used for the theory links</h2>
+              <ul>
+                <li>Catford, J. C. (1965). <em>A Linguistic Theory of Translation</em>. Oxford University Press.</li>
+                <li>Lakoff, G., &amp; Johnson, M. (1980). <em>Metaphors We Live By</em>. University of Chicago Press.</li>
+                <li>McEnery, T., &amp; Hardie, A. (2012). <em>Corpus Linguistics: Method, Theory and Practice</em>. Cambridge University Press.</li>
+                <li>Newmark, P. (1988). <em>A Textbook of Translation</em>. Prentice Hall.</li>
+                <li>Nida, E. A. (1964). <em>Toward a Science of Translating</em>. E. J. Brill.</li>
+                <li>Sager, J. C. (1990). <em>A Practical Course in Terminology Processing</em>. John Benjamins.</li>
+                <li>Toury, G. (1995). <em>Descriptive Translation Studies and Beyond</em>. John Benjamins.</li>
+                <li>Vinay, J.-P., &amp; Darbelnet, J. (1958/1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-J. Hamel, Trans.). John Benjamins.</li>
+              </ul>
+            </section>
+          </div>
+          <div data-lang-block="zh" hidden>
+            <section class="doc-section" id="scope-zh">
+              <h2>適用範圍</h2>
+              <p>
+                本準則比較英文植物常用名與繁體中文名稱之間，能從名稱本身看出的對應關係。它不主張中文名稱一定由英文翻譯而來；每一對名稱只視為同一分類群、具有來源紀錄的跨語言命名對應。
+              </p>
+              <div class="doc-callout">
+                <strong>本版本的核對紀錄</strong>
+                <p>1.0 版已於<strong>五十一筆</strong>人工核對中實際套用：二十四筆來自固定種子核對子集，另外二十七筆是學生在隨機滾動及點按時選出的補充條目。學生修訂了<strong>七個類別</strong>，並標記<strong>兩個名稱</strong>需修正，合共回報<strong>五十一筆中有九個錯誤（17.6%）</strong>。該階段保留各類定義及判定次序；1.1 版以學生自己的文字重寫五類定義，完整歷史保留於下方變更紀錄。</p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="coding-unit-zh">
+              <h2>編碼單位與判定次序</h2>
+              <p>
+                一筆編碼單位是一個雙語名稱對：<code>source_text</code> 是英文主要常用名，<code>target_text</code> 是繁體中文主要名稱；學名只用來核對兩者是否指向同一物種。其他別名保留在獨立欄位，不參與主要詞對的判定。
+              </p>
+              <div class="doc-callout">
+                <strong>判定次序（命中即停）</strong>
+                <ol>
+                  <li>先確認是乾淨的一對一、已連結同一分類群的詞對；不是則編 <strong>05</strong>。</li>
+                  <li>中文形式是否明顯模仿英文、拉丁文或其他來源語的讀音？是則編 <strong>04</strong>。</li>
+                  <li>名稱是否由比喻、擬人、動物形象或文化聯想推動？是則編 <strong>03</strong>。</li>
+                  <li>若兩邊仍有透明描述，共享主要線索編 <strong>01</strong>，描述重點改變則編 <strong>02</strong>。</li>
+                  <li>以上皆無法建立透明連結，才暫編 <strong>05</strong>。</li>
+                </ol>
+              </div>
+            </section>
+
+            <section class="doc-section" id="categories-zh">
+              <h2>五個類別</h2>
+              <p>五類互斥，必須按上述次序套用，避免同一個有趣名稱同時獲得兩個標籤。</p>
+
+              <article class="category-card" id="category-01-zh">
+                <div class="category-card-header"><span class="category-number">01</span><div><h3>直接描述對應</h3><p>當中文和英文名稱明顯描述同一植物，並共享相同線索，例如顏色、棲地或直接翻譯措辭等。</p></div></div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>理論來源</strong><p>Vinay &amp; Darbelnet（1958/1995）的字面翻譯與借譯；Nida（1964）的形式對應。</p></div>
+                  <div class="category-detail"><strong>判定規則</strong><p>在排除 05、04、03 後，若雙方共享一個內容線索，且沒有互相矛盾的主要描述，就編 01。只有「樹、草、花」等泛稱量詞不算共享線索。</p></div>
+                  <div class="category-detail"><strong>正面例子</strong><p><span class="example-pair">White clover → 白花三葉草</span><br />white 保留為「白」，clover 展開成三葉草本描述。<br /><br /><span class="example-pair">Prickly Wild Rose → 刺薔薇</span><br />prickly 對應「刺」，rose 保留為植物中心詞「薔薇」。</p></div>
+                  <div class="category-detail"><strong>反面例子</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />paper 和 mulberry 都沒有以透明構詞成分出現在中文名中；「樹」只是泛稱，所以應歸 05。</p></div>
+                  <div class="category-detail"><strong>邊界個案</strong><p><span class="example-pair">Scots pine → 歐洲赤松</span><br />兩邊都有描述，但 Scots 被放大成「歐洲」，中文又加上「赤」的色彩重點；描述框架改變，編 02 而非 01。</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-02-zh">
+                <div class="category-card-header"><span class="category-number">02</span><div><h3>描述重點轉移</h3><p>兩個名稱都描述該植物，但主要線索不一致：例如兩者突出不同植物特徵，或其中一方比對應名稱更詳細。</p></div></div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>理論來源</strong><p>Vinay &amp; Darbelnet 的調節（modulation）；Newmark（1988）的描述性等值與語意調整。</p></div>
+                  <div class="category-detail"><strong>判定規則</strong><p>兩邊各有可指出的描述線索，但主要線索不相配時編 02；請分別記錄英文線索和中文線索。若能共享主要線索，應回到 01。</p></div>
+                  <div class="category-detail"><strong>正面例子</strong><p><span class="example-pair">White beggarticks → 大花咸豐草</span><br />英文選花顏色「白」，中文選花大小「大花」。<br /><br /><span class="example-pair">Creeping woodsorrel → 黃花酢醬草</span><br />英文突出匍匐習性，中文突出黃色花朵。<br /><br /><span class="example-pair">Tridax daisy → 長柄菊</span><br />英文以雛菊狀花命名，中文突出長花柄和菊狀花。</p></div>
+                  <div class="category-detail"><strong>反面例子</strong><p><span class="example-pair">White clover → 白花三葉草</span><br />主要顏色線索 white →「白」保留，故編 01。</p></div>
+                  <div class="category-detail"><strong>邊界個案</strong><p><span class="example-pair">Scots pine → 歐洲赤松</span><br />地區與顏色都有調整，但仍能從兩邊名稱看出植物特徵，因此是 02，不是完全無法重建的 05。</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-03-zh">
+                <div class="category-card-header"><span class="category-number">03</span><div><h3>比喻或文化聯想對應</h3><p>把它理解為有動機的意象：至少一個名稱透過比喻、擬人或動物特徵，或任何文化象徵運作；另一個名稱呼應、轉移或替換該意象。</p></div></div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>理論來源</strong><p>Lakoff &amp; Johnson（1980）的概念隱喻；Newmark（1988）的文化等值與語意翻譯。</p></div>
+                  <div class="category-detail"><strong>判定規則</strong><p>在排除 04 後，若名稱本身或來源註釋支持非字面形象、擬人或文化聯想，就編 03。即使形象不同，只要能說明它在命名中發揮相似作用，仍可歸本類。</p></div>
+                  <div class="category-detail"><strong>正面例子</strong><p><span class="example-pair">Sensitive Plant → 含羞草</span><br />兩邊都把葉片反應擬人化為敏感或害羞。<br /><br /><span class="example-pair">Firecracker plant → 炮竹紅</span><br />同樣借用炮竹形象，並保留紅色線索。<br /><br /><span class="example-pair">Poinsettia → 聖誕紅</span><br />英文保留人名來源，中文改用聖誕節與紅色的文化聯想。</p></div>
+                  <div class="category-detail"><strong>反面例子</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />沒有來源支持兩者之間存在形象或文化替換；在找到證據前留在 05。</p></div>
+                  <div class="category-detail"><strong>邊界個案</strong><p><span class="example-pair">Snake Plant → 虎尾蘭</span><br />英文用蛇，中文用虎尾；形象不同，但兩邊同樣以動物外形作比喻，因此編 03。</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-04-zh">
+                <div class="category-card-header"><span class="category-number">04</span><div><h3>音譯、音意合譯或借用對應</h3><p>中文名稱模仿英文、拉丁文或「歷史上傳入的來源語詞」的讀音，可能是音譯，或是音近成分加上中文詞素（例如樹或花）的合譯。</p></div></div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>理論來源</strong><p>Vinay &amp; Darbelnet 的借用；Catford（1965）的語音翻譯；Newmark 的轉移（transference）。</p></div>
+                  <div class="category-detail"><strong>判定規則</strong><p>要有音節相似，並有詞源或詞典來源支持借用，才編 04。請記下來源詞形；只有一個相同漢字或現代拼寫相似，不足以證明音譯。</p></div>
+                  <div class="category-detail"><strong>正面例子</strong><p><span class="example-pair">Coffee → 咖啡樹</span><br />「咖啡」近似國際／英文形式，「樹」加上語意量詞，是音意合譯。<br /><br /><span class="example-pair">cacao tree → 可可樹</span><br />「可可」近似 cacao，「樹」標明木本植物。</p></div>
+                  <div class="category-detail"><strong>反面例子</strong><p><span class="example-pair">Orange Jasmine → 月橘</span><br />沒有模仿 orange jasmine 讀音的成分，不可只因名稱特別就編作音譯。</p></div>
+                  <div class="category-detail"><strong>邊界個案</strong><p><span class="example-pair">Horse Mint → 歐薄荷</span><br />「薄荷」有歷史借用背景，但本詞對不是把英文 mint 重新音譯；horse 被改成歐洲，因此把舊借用成分視為背景，修飾語轉移編 02。像 <span class="example-pair">Tamarind → 羅望子</span> 這類候選，須有詞源來源確認來源語詞形才編 04，否則編 05。</p></div>
+                </div>
+              </article>
+
+              <article class="category-card" id="category-05-zh">
+                <div class="category-card-header"><span class="category-number">05</span><div><h3>不清楚或未解決的對應</h3><p>沒有乾淨名稱對的詞對，或雖有已確認名稱對，但不屬於描述、比喻、文化或音譯借用類別。本類同時涵蓋未解決的對齊，以及既定但相當不清楚的命名慣例。</p></div></div>
+                <div class="category-grid">
+                  <div class="category-detail"><strong>理論來源</strong><p>Sager（1990）以概念為本的術語研究與概念核對；Toury（1995）對既定規範與慣用對應的討論；McEnery &amp; Hardie（2012）的語料庫標註品質與一致性。</p></div>
+                  <div class="category-detail"><strong>判定規則</strong><p>若 04、03、01、02 都不成立，就編 05；若 source_text 和 target_text 不是同一已核實分類群的乾淨一對一詞對，也立即編 05。請在備註寫明原因是「對齊未解決」或「不透明慣例」；若「沒有線索」只是線索詞表沒有命中，信心標為低。</p></div>
+                  <div class="category-detail"><strong>正面例子</strong><p><span class="example-pair">Paper mulberry → 構樹</span><br />同一樹種的有來源詞對，但現代名稱沒有透明共享的描述成分，屬不透明慣例。<br /><br /><span class="example-pair">common hibiscus → 木槿</span><br />兩者都是既定名稱，中文不是 common hibiscus 的透明逐項對應。<br /><br /><span class="example-pair">Potato-smell → 小果葉下珠、多花油柑、爛頭砵</span><br />一個英文名稱對上三個中文名稱，屬未解決的對齊問題。<br /><br /><span class="example-pair">Jungle Rice → 芒稷 (光頭稗)</span><br />中文欄仍把括號內另名留在主要名稱裡。</p></div>
+                  <div class="category-detail"><strong>反面例子</strong><p><span class="example-pair">Coffee → 咖啡樹</span><br />雖然是音意合譯，仍是一對一清楚詞對，應編 04。</p></div>
+                  <div class="category-detail"><strong>邊界個案</strong><p><span class="example-pair">Elephant’s Ear → 血桐</span><br />英文像在描述耳朵狀葉片，但中文的「血／桐」是否來自樹液或地方命名，現有紀錄未證明。不要自行補出比喻：暫編 05（低信心），備註查地方命名來源。同樣，<span class="example-pair">Red Azalea → 映山紅 , 紅杜鵑, 唐杜鵑</span> 顯示三個名稱並列：先編 05，待選定一個權威主要名稱、把其他名稱移到別名欄後，再重新編碼。</p></div>
+                </div>
+              </article>
+
+            </section>
+
+            <section class="doc-section" id="worked-examples-zh">
+              <h2>個案速查</h2>
+              <table class="doc-table">
+                <thead><tr><th>詞對（英文 → 繁體中文）</th><th>類別</th><th>理由</th></tr></thead>
+                <tbody>
+                  <tr><td>White clover → 白花三葉草</td><td>01</td><td>white 保留為「白」，植物中心詞以三葉草本展開。</td></tr>
+                  <tr><td>Prickly Wild Rose → 刺薔薇</td><td>01</td><td>prickly →「刺」共享，rose →「薔薇」保留。</td></tr>
+                  <tr><td>White beggarticks → 大花咸豐草</td><td>02</td><td>英文突出白色，中文突出大花。</td></tr>
+                  <tr><td>Creeping woodsorrel → 黃花酢醬草</td><td>02</td><td>英文突出匍匐習性，中文突出黃花。</td></tr>
+                  <tr><td>Tridax daisy → 長柄菊</td><td>02</td><td>由雛菊式名稱轉為長柄菊狀花描述。</td></tr>
+                  <tr><td>Scots pine → 歐洲赤松</td><td>02</td><td>Scots 放大為歐洲，並突出赤色松樹。</td></tr>
+                  <tr><td>Sensitive Plant → 含羞草</td><td>03</td><td>兩邊都把碰觸反應擬人化為敏感／害羞。</td></tr>
+                  <tr><td>Firecracker plant → 炮竹紅</td><td>03</td><td>炮竹形象和紅色線索都保留。</td></tr>
+                  <tr><td>Snake Plant → 虎尾蘭</td><td>03</td><td>動物形象由蛇轉為虎尾，但兩邊同屬比喻命名。</td></tr>
+                  <tr><td>Poinsettia → 聖誕紅</td><td>03</td><td>人名來源改以聖誕節與紅色的文化聯想命名。</td></tr>
+                  <tr><td>Paper mulberry → 構樹</td><td>05</td><td>現代詞對沒有透明的共享描述、形象或讀音。</td></tr>
+                  <tr><td>common hibiscus → 木槿</td><td>05</td><td>既定物種對應，但中文形式不透明。</td></tr>
+                  <tr><td>Elephant’s Ear → 血桐</td><td>05*</td><td>暫定：未有命名來源前，不假設血／樹液的聯想。</td></tr>
+                  <tr><td>Coffee Senna → 望江南</td><td>05*</td><td>暫定：紀錄未證明文學聯想如何形成。</td></tr>
+                  <tr><td>Coffee → 咖啡樹</td><td>04</td><td>音譯「咖啡」加語意量詞「樹」。</td></tr>
+                  <tr><td>cacao tree → 可可樹</td><td>04</td><td>音譯「可可」加語意量詞「樹」。</td></tr>
+                  <tr><td>Tamarind → 羅望子</td><td>04*</td><td>可能為歷史借用；定稿前查詞源確認來源詞形。</td></tr>
+                  <tr><td>Potato-smell → 小果葉下珠、多花油柑、爛頭砵</td><td>05</td><td>一個英文名稱對應三個中文名稱。</td></tr>
+                  <tr><td>Jungle Rice → 芒稷 (光頭稗)</td><td>05</td><td>主要名稱欄仍含括號另名。</td></tr>
+                  <tr><td>Red Azalea → 映山紅 , 紅杜鵑, 唐杜鵑</td><td>05</td><td>目標欄是三個名稱的逗號清單。</td></tr>
+                </tbody>
+              </table>
+              <p><small>* 表示邊界標籤，尚未可當作研究發現的穩定分佈。</small></p>
+            </section>
+            <section class="doc-section" id="workflow-zh">
+              <h2>編碼流程</h2>
+              <ol>
+                <li>開啟連結的 iNaturalist 分類群頁，確認兩個名稱指向同一植物；中文名稱出乎意料時，再查 Wikidata 或植物誌。</li>
+                <li>原樣抄錄英文和中文主要名稱，不要默默清理。若任何一欄把多個別名捆在一起，先記 05，並記錄正規化決定。</li>
+                <li>按次序判定：先檢查乾淨對齊（未解決 → 05），再依次檢查 04 → 03 → 01／02，仍無透明橋樑才以 05 作剩餘類；用一短句寫下共享線索、形象、來源詞形或缺少的證據。</li>
+                <li>先試編 20–30 筆，再換次序重讀，列出所有不一致和困難邊界；修訂本準則後才編其餘資料。</li>
+                <li>按原來源核對條目；確認名稱、類別和備註後，才把 <code>human_checked</code> 由 <code>no</code> 改為 <code>yes</code>，並記錄發現及改正的錯誤數。已完成的人工核對包含五十一筆：二十四筆來自固定種子子集，二十七筆屬隨機瀏覽補充。</li>
+                <li>每次修改定義、判定規則或例子，都在下方新增一行日期、版本、變更與原因；不要覆蓋舊行，因為紀錄本身就是可靠性的證據。</li>
+              </ol>
+              <div class="doc-callout">
+                <strong>已完成人工核對</strong>
+                <p>人工核對集合共有五十一筆，回報九個錯誤（17.6%）：七次類別修訂及兩筆標記名稱需修正。其餘四百四十九筆仍保留 AI 暫定標籤，並在語料實驗室中清楚標示。</p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="change-log-zh">
+              <h2>變更紀錄</h2>
+              <table class="doc-table">
+                <thead><tr><th>日期</th><th>版本</th><th>變更</th><th>原因</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-12-12</td><td>0.1</td><td>建立四類版本：透明描述、重構描述、慣用／不透明、未能確定。</td><td>第一個 AI 協助架構，尚未由學生試編。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.2</td><td>擴充為六類：把比喻／文化命名、音譯／音意合譯分開，並把非對等對齊移至品質控制類（06）；加入判定次序、第二組正面例子、個案表，以及附信心和理由的暫定標籤。</td><td>在凍結語料庫上桌面檢查後，發現比喻／文化動機和借用形式需要獨立類別，而中欄多名稱屬對齊問題而非翻譯策略。這仍只是 AI 協助的桌面修訂，不是學生的獨立試編。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.3</td><td>把舊類別 04（慣用或不透明對應）及 06（非對等或待核對對齊）合併為新類別 05「不清楚或未解決的對應」，並把音譯／音意合譯借用移至類別 04；其餘類別保持不變。</td><td>學生認為既定但不透明的名稱對，與未解決的對齊問題難以可靠區分。合併後能簡化剩餘類，同時保留 01–04 的分析區分。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.4</td><td>依學生要求把五類的英文名稱改為較簡潔的標籤：01 Direct &amp; descriptive；02 Reframed, but still descriptive；03 Figurative or culturally motivated；04 Phonetic (sound-based) or hybrid loan；05 Unclear or unresolved。</td><td>學生希望英文標籤更簡短清楚；類別定義、編號、中文名稱及資料歸類均不變。</td></tr>
+                  <tr><td>2026-12-18</td><td>1.0</td><td>完成五十一筆人工核對後保留全部五類及判定規則，記錄學生七次類別修訂、兩筆名稱標記修正，以及五十一筆中有九個錯誤（17.6%）。</td><td>分類準則已在完整核對集合（二十四筆固定種子條目及二十七筆隨機瀏覽條目）中實際套用；學生保留五類架構，定義其後沒有再修改。</td></tr>
+                  <tr><td>2026-12-18</td><td>1.1</td><td>以學生自己的文字重寫類別 01–05 的定義，並更新相應繁體中文定義。</td><td>學生以自己文字取代 AI 草擬的類別定義，同時保留類別名稱、判定規則、例子及已編碼條目。</td></tr>
+                </tbody>
+              </table>
+              <p>1.1 版以學生自己的文字重寫五類定義，同時保留編碼框架及審核結果。日後如修改任何定義、判定規則或例子，請新增一行有日期的紀錄，不要刪除早先的紀錄。</p>
+            </section>
+
+            <section class="doc-section" id="references-zh">
+              <h2>理論來源參考文獻</h2>
+              <ul>
+                <li>Catford, J. C. (1965). <em>A Linguistic Theory of Translation</em>. Oxford University Press.</li>
+                <li>Lakoff, G., &amp; Johnson, M. (1980). <em>Metaphors We Live By</em>. University of Chicago Press.</li>
+                <li>McEnery, T., &amp; Hardie, A. (2012). <em>Corpus Linguistics: Method, Theory and Practice</em>. Cambridge University Press.</li>
+                <li>Newmark, P. (1988). <em>A Textbook of Translation</em>. Prentice Hall.</li>
+                <li>Nida, E. A. (1964). <em>Toward a Science of Translating</em>. E. J. Brill.</li>
+                <li>Sager, J. C. (1990). <em>A Practical Course in Terminology Processing</em>. John Benjamins.</li>
+                <li>Toury, G. (1995). <em>Descriptive Translation Studies and Beyond</em>. John Benjamins.</li>
+                <li>Vinay, J.-P., &amp; Darbelnet, J. (1958/1995). <em>Comparative Stylistics of French and English: A Methodology for Translation</em> (J. C. Sager &amp; M.-J. Hamel, Trans.). John Benjamins.</li>
+              </ul>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="doc-footer">
+      <a href="index.html" data-en="Back to the plant explorer" data-zh="返回植物探索頁">Back to the plant explorer</a> · <a href="credits.html" data-en="Credits &amp; acknowledgements" data-zh="鳴謝與授權">Credits &amp; acknowledgements</a>
+    </footer>
+  </body>
+</html>

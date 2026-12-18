@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore plants commonly observed across Asia and nearby regions through English and Traditional Chinese names, photos, and playful visual guides."
+    />
+    <title>Leaf & Bloom Asia · 亞洲植物花園</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <script src="plants.js?v=20261218-14" defer></script>
+    <script src="asia-map.js?v=20261218-14" defer></script>
+    <script src="project-docs.js?v=20261218-14" defer></script>
+    <script src="app.js?v=20261218-14" defer></script>
+  </head>
+  <body
+    data-title-en="Leaf &amp; Bloom Asia · Asia Plant Garden"
+    data-title-zh="葉間亞洲 · 亞洲植物花園"
+  >
+    <div class="page-grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Leaf and Bloom Asia, home"
+        data-aria-en="Leaf and Bloom Asia, home" data-aria-zh="葉間亞洲，返回首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small data-en="Plants of Asia &amp; nearby regions" data-zh="亞洲及鄰近地區植物花園">亞洲及鄰近地區植物花園</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-zh="主要導覽">
+        <a href="#explore" data-en="Explore" data-zh="探索">Explore</a>
+        <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a href="#trails" data-en="Trails" data-zh="主題路線">Trails</a>
+        <a href="#bloom" data-en="Bloom lab" data-zh="花卉實驗室">Bloom lab</a>
+        <a href="#journal" data-en="Field journal" data-zh="野外筆記">Field journal</a>
+        <a href="#quiz" data-en="Plant quiz" data-zh="植物問答">Plant quiz</a>
+        <a href="review.html" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to night garden">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="project-doc-links" aria-label="Project documents" data-aria-en="Project documents" data-aria-zh="專題文件">
+      <span data-en="Project pages" data-zh="專題頁面">Project pages</span>
+      <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+      <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="分類準則">Codebook</a>
+      <a href="ai-use.html" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</a>
+      <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✿</span> <span data-en="A living field guide to Asia &amp; nearby regions" data-zh="一本活生生的亞洲及鄰近地區野外指南">A living field guide to Asia &amp; nearby regions</span></p>
+          <h1 data-en="Meet the plants of Asia &amp; nearby regions." data-zh="認識亞洲及鄰近地區的植物。">Meet the plants of Asia &amp; nearby regions.</h1>
+          <p class="hero-lede"
+            data-en="Search in English, Traditional Chinese, or scientific names. See a photo, notice a distinguishing feature, and grow your plant vocabulary one bloom at a time."
+            data-zh="可用英文、繁體中文或學名搜尋。看看照片、留意辨認特徵，讓我們每次認識一朵花，慢慢累積植物詞彙。">
+            Search in English, Traditional Chinese, or scientific names. See a photo, notice a distinguishing
+            feature, and grow your plant vocabulary one bloom at a time.
+          </p>
+          <form class="hero-search" id="hero-search" role="search">
+            <label class="sr-only" for="hero-query" data-en="Search plants by name" data-zh="按名稱搜尋植物">Search plants by name</label>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="hero-query"
+              name="q"
+              type="search"
+              autocomplete="off"
+              placeholder="Try lotus, 蘭, Hibiscus, or a scientific name"
+              data-placeholder-en="Try lotus, 蘭, Hibiscus, or a scientific name"
+              data-placeholder-zh="試試蓮花、蘭、Hibiscus 或學名"
+            />
+            <button class="button button-primary" type="submit" data-en="Find a plant" data-zh="尋找植物">Find a plant</button>
+            <div class="suggestions" id="hero-suggestions" hidden></div>
+          </form>
+          <div class="hero-actions">
+            <button class="button button-soft" id="surprise-hero" type="button">
+              <span aria-hidden="true">✧</span> <span data-en="Surprise me" data-zh="給我驚喜">Surprise me</span>
+            </button>
+            <a class="text-link" href="#explore"><span data-en="Browse the collection" data-zh="瀏覽植物圖鑑">Browse the collection</span> <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div
+          class="hero-art hero-photo-collage"
+          id="hero-photo-collage"
+          aria-label="An animated photo slideshow of plants from the collection"
+          data-aria-en="An animated photo slideshow of plants from the collection"
+          data-aria-zh="植物圖鑑照片輪播"
+          aria-roledescription="carousel"
+        ></div>
+      </section>
+
+      <section class="explorer section-shell" id="explore">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-en="The garden index" data-zh="植物圖鑑索引">The garden index</p>
+            <h2 data-en="Find a familiar face" data-zh="找一位熟悉的朋友">Find a familiar face</h2>
+            <p data-en="Search any name, then narrow the garden by origin. Cards show an identifying prompt even when a fuller description is not available."
+              data-zh="搜尋任何名稱，再按原產地等條件收窄範圍。即使沒有完整簡介，每張卡片仍會提供辨認提示。">
+              Search any name, then narrow the garden by origin. Cards show an identifying prompt
+              even when a fuller description is not available.
+            </p>
+          </div>
+          <div class="field-note">
+            <span aria-hidden="true">✎</span>
+            <p data-html-en="Tip: try a Chinese character such as <strong>花</strong>, <strong>樹</strong>, or <strong>蘭</strong>."
+              data-html-zh="小貼士：試試「<strong>花</strong>」、「<strong>樹</strong>」或「<strong>蘭</strong>」等中文字。">Tip: try a Chinese character such as <strong>花</strong>, <strong>樹</strong>, or <strong>蘭</strong>.</p>
+          </div>
+        </div>
+
+        <div class="explorer-controls">
+          <form class="search-panel" id="explore-search" role="search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="explore-query" data-en="Search the plant collection" data-zh="搜尋植物圖鑑">Search the plant collection</label>
+            <input
+              id="explore-query"
+              type="search"
+              autocomplete="off"
+              placeholder="Search names or aliases…"
+              data-placeholder-en="Search names or aliases…"
+              data-placeholder-zh="搜尋名稱或別名…"
+            />
+            <button class="clear-search" id="clear-search" type="button" aria-label="Clear search" data-aria-en="Clear search" data-aria-zh="清除搜尋" hidden>×</button>
+          </form>
+          <label class="sort-control">
+            <span data-en="Sort" data-zh="排序">Sort</span>
+            <select id="sort-select">
+              <option value="rank" data-en="Most observed" data-zh="觀察次數最多">Most observed</option>
+              <option value="name-en" data-en="English A–Z" data-zh="英文 A–Z">English A–Z</option>
+              <option value="name-zh" data-en="Chinese character order" data-zh="中文筆畫順序">中文筆畫順序</option>
+              <option value="observations" data-en="Global observations" data-zh="全球觀察次數">Global observations</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-row" aria-label="Filter by origin status" data-aria-en="Filter by origin status" data-aria-zh="按原產狀態篩選">
+          <button class="filter-chip is-active" type="button" data-status="all" aria-pressed="true" data-en="All plants" data-zh="所有植物">All plants</button>
+          <button class="filter-chip" type="button" data-status="native" aria-pressed="false">
+            <span class="status-dot status-native" aria-hidden="true"></span> <span data-en="Native" data-zh="原生">Native</span>
+          </button>
+          <button class="filter-chip" type="button" data-status="endemic" aria-pressed="false">
+            <span class="status-dot status-endemic" aria-hidden="true"></span> <span data-en="Endemic" data-zh="特有">Endemic</span>
+          </button>
+          <button class="filter-chip" type="button" data-status="introduced" aria-pressed="false">
+            <span class="status-dot status-introduced" aria-hidden="true"></span> <span data-en="Introduced" data-zh="外來引入">Introduced</span>
+          </button>
+          <button class="filter-chip" type="button" data-status="unknown" aria-pressed="false">
+            <span class="status-dot status-unknown" aria-hidden="true"></span> <span data-en="Unclassified" data-zh="未分類">Unclassified</span>
+          </button>
+        </div>
+
+        <div class="advanced-filter-panel" aria-label="Plant trait and region filters">
+          <div class="advanced-filter-heading">
+            <div>
+              <span class="mini-label" data-en="Field-guide filters" data-zh="野外指南篩選">Field-guide filters</span>
+              <strong data-en="Search by where it grows and what it looks like" data-zh="按生長地和外觀特徵搜尋">Search by where it grows and what it looks like</strong>
+            </div>
+            <p data-en="Traits marked “inferred” come from names and descriptive text, not verified botanical measurements."
+              data-zh="標示為「推斷」的特徵來自名稱及文字描述，並非經核實的植物學測量。">Traits marked “inferred” come from names and descriptive text, not verified botanical measurements.</p>
+          </div>
+          <div class="advanced-filter-grid">
+            <label>
+              <span data-en="Country or region" data-zh="國家或地區">Country or region</span>
+              <select id="country-filter">
+                <option value="all" data-en="All origins" data-zh="所有原產地">All origins</option>
+              </select>
+            </label>
+            <label>
+              <span data-en="Growth form" data-zh="生長形態">Growth form</span>
+              <select id="growth-filter">
+                <option value="all" data-en="Any form" data-zh="任何形態">Any form</option>
+              </select>
+            </label>
+            <label>
+              <span data-en="Colour cue" data-zh="顏色線索">Colour cue</span>
+              <select id="color-filter">
+                <option value="all" data-en="Any colour" data-zh="任何顏色">Any colour</option>
+              </select>
+            </label>
+            <label>
+              <span data-en="Habitat cue" data-zh="棲地線索">Habitat cue</span>
+              <select id="habitat-filter">
+                <option value="all" data-en="Any habitat" data-zh="任何棲地">Any habitat</option>
+              </select>
+            </label>
+            <label>
+              <span data-en="Special feature" data-zh="特別特徵">Special feature</span>
+              <select id="feature-filter">
+                <option value="all" data-en="Any feature" data-zh="任何特徵">Any feature</option>
+              </select>
+            </label>
+            <button class="advanced-clear" id="clear-advanced" type="button" data-en="Clear field-guide filters" data-zh="清除野外指南篩選">Clear field-guide filters</button>
+          </div>
+        </div>
+
+        <div class="results-heading">
+          <p id="results-count" aria-live="polite">Showing 24 plants</p>
+          <button class="text-button" id="reset-filters" type="button" data-en="Reset garden" data-zh="重設圖鑑">Reset garden</button>
+        </div>
+
+        <div class="plant-grid" id="plant-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">❀</span>
+          <h3 data-en="No plant peeked out" data-zh="暫時找不到植物">No plant peeked out</h3>
+          <p data-en="Try another spelling, Chinese character, or status." data-zh="試試其他拼法、中文字或狀態。">Try another spelling, Chinese character, or status.</p>
+          <button class="button button-primary" id="empty-reset" type="button" data-en="Show every plant" data-zh="顯示所有植物">Show every plant</button>
+        </div>
+        <div class="load-more-wrap">
+          <button class="button button-primary" id="load-more" type="button" data-en="Grow the garden" data-zh="載入更多植物">Grow the garden</button>
+        </div>
+      </section>
+
+      <section class="trail-section section-shell" id="trails">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-en="Choose a trail" data-zh="選一條路線">Choose a trail</p>
+            <h2 data-en="Wander with a theme" data-zh="按主題漫遊">Wander with a theme</h2>
+            <p data-en="Start with a region, habitat, or identifying feature. Each trail turns the full collection of plants from Asia and nearby regions into a smaller garden to explore."
+              data-zh="從地區、棲地或辨認特徵開始。每條路線會把亞洲及鄰近地區的整份植物圖鑑，變成一個較小的探索花園。">
+              Start with a region, habitat, or identifying feature. Each trail turns the full
+              collection of plants from Asia and nearby regions into a smaller garden to explore.
+            </p>
+          </div>
+          <div class="field-note">
+            <span aria-hidden="true">↗</span>
+            <p data-en="Trail cards update the explorer below with a pre-set field-guide filter." data-zh="路線卡片會套用預設的野外指南篩選，並更新上方植物探索區。">Trail cards update the explorer below with a pre-set field-guide filter.</p>
+          </div>
+        </div>
+        <div class="atlas-panel">
+          <div class="atlas-copy">
+            <span class="mini-label" data-en="Interactive regional atlas" data-zh="互動地區地圖">Interactive regional atlas</span>
+            <h3 data-en="Where does the evidence overlap?" data-zh="觀察證據在哪裏重疊？">Where does the evidence overlap?</h3>
+            <p data-en="Explore Asia and nearby regions, including Russia. Select a country or pin to filter the garden; darker shapes and numbered pins show more checklist evidence."
+              data-zh="探索亞洲及鄰近地區（包括俄羅斯）。選取國家或標記即可篩選植物圖鑑；顏色較深的地區及編號標記代表更多名錄證據。">
+              Explore Asia and nearby regions, including Russia. Select a country or pin to filter
+              the garden; darker shapes and numbered pins show more checklist evidence.
+            </p>
+            <div class="atlas-selection" id="atlas-selection" aria-live="polite">
+              <span data-en="Choose a country on the map or use the trails below." data-zh="請在地圖上選取國家，或使用下方的路線。">Choose a country on the map or use the trails below.</span>
+            </div>
+          </div>
+          <div class="atlas-map-column">
+            <div class="atlas-map-wrap">
+              <svg
+                class="asia-atlas"
+                id="asia-atlas"
+                viewBox="0 0 900 560"
+                preserveAspectRatio="xMidYMid meet"
+                role="group"
+                aria-label="Interactive map of Asia and nearby regions with plant counts by country"
+                data-aria-en="Interactive map of Asia and nearby regions with plant counts by country"
+                data-aria-zh="亞洲及鄰近地區互動地圖，顯示各國植物數量"
+              ></svg>
+            </div>
+            <div class="atlas-controls" aria-label="Map view controls" data-aria-en="Map view controls" data-aria-zh="地圖檢視控制">
+              <div class="atlas-zoom-controls" role="group" aria-label="Zoom the map" data-aria-en="Zoom the map" data-aria-zh="縮放地圖">
+                <button class="atlas-control-button" type="button" data-atlas-zoom="out" aria-label="Zoom out" data-aria-en="Zoom out" data-aria-zh="縮小">−</button>
+                <output class="atlas-zoom-label" id="atlas-zoom-label" aria-live="polite">100%</output>
+                <button class="atlas-control-button" type="button" data-atlas-zoom="in" aria-label="Zoom in" data-aria-en="Zoom in" data-aria-zh="放大">+</button>
+                <button class="atlas-reset-button" type="button" data-atlas-zoom="reset" data-en="Reset view" data-zh="重設檢視">Reset view</button>
+              </div>
+              <label class="atlas-pan-control">
+                <span data-html-en="West <span aria-hidden=&quot;true&quot;>↔</span> East" data-html-zh="西 <span aria-hidden=&quot;true&quot;>↔</span> 東">West <span aria-hidden="true">↔</span> East</span>
+                <input id="atlas-pan-x" type="range" min="0" max="100" value="50" aria-label="Move the map west or east" data-aria-en="Move the map west or east" data-aria-zh="向東或向西移動地圖" disabled />
+              </label>
+              <label class="atlas-pan-control">
+                <span data-html-en="North <span aria-hidden=&quot;true&quot;>↕</span> South" data-html-zh="北 <span aria-hidden=&quot;true&quot;>↕</span> 南">North <span aria-hidden="true">↕</span> South</span>
+                <input id="atlas-pan-y" type="range" min="0" max="100" value="50" aria-label="Move the map north or south" data-aria-en="Move the map north or south" data-aria-zh="向北或向南移動地圖" disabled />
+              </label>
+              <p class="atlas-control-hint" id="atlas-control-hint" data-en="Zoom in with + to unlock the horizontal and vertical panning bars." data-zh="按 + 放大後，即可使用水平及垂直平移滑桿。">Zoom in with + to unlock the horizontal and vertical panning bars.</p>
+            </div>
+          </div>
+        </div>
+        <div class="trail-grid" id="trail-grid"></div>
+      </section>
+
+      <section class="bloom-lab section-shell" id="bloom">
+        <div class="section-heading centered">
+          <div>
+            <p class="eyebrow" data-en="The bloom lab" data-zh="花卉實驗室">The bloom lab</p>
+            <h2 data-en="See the collection as a garden" data-zh="把植物圖鑑看成一座花園">See the collection as a garden</h2>
+            <p data-en="Each view offers another way to wander the collection." data-zh="每個檢視方式，都是一種漫遊植物圖鑑的新角度。">Each view offers another way to wander the collection.</p>
+          </div>
+        </div>
+
+        <div class="lab-grid">
+          <article class="viz-panel commonness-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="mini-label" data-en="Observation popularity" data-zh="觀察熱度">Observation popularity</p>
+                <h3 data-en="The most-noticed blooms" data-zh="最常被記錄的植物">The most-noticed blooms</h3>
+              </div>
+              <span class="panel-note" data-en="Research-grade observations from the iNaturalist Asia place." data-zh="來自 iNaturalist 亞洲地區的研究級觀察。">Research-grade observations from the iNaturalist Asia place.</span>
+            </div>
+            <div class="rank-garden" id="rank-garden"></div>
+          </article>
+
+          <article class="viz-panel name-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="mini-label" data-en="Bilingual discovery" data-zh="雙語探索">Bilingual discovery</p>
+                <h3 data-en="The Chinese name garden" data-zh="中文名稱花園">The Chinese name garden</h3>
+              </div>
+              <span class="panel-note" data-en="Tap a character to reveal matching plant names." data-zh="點按中文字，找出含有該字的植物名稱。">Tap a character to reveal matching plant names.</span>
+            </div>
+            <div class="character-garden" id="character-garden" aria-label="Common characters in Traditional Chinese plant names" data-aria-en="Common characters in Traditional Chinese plant names" data-aria-zh="繁體中文植物名稱常見字"></div>
+          </article>
+
+          <article class="viz-panel observation-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="mini-label" data-en="A different lens" data-zh="另一種視角">A different lens</p>
+                <h3 data-en="Local attention, global range" data-zh="本地關注，全球分布">Local attention, global range</h3>
+              </div>
+              <span class="panel-note" data-en="Each dot is a plant. Hover or tap to meet it." data-zh="每一點代表一種植物，將游標移上或點按即可認識它。">Each dot is a plant. Hover or tap to meet it.</span>
+            </div>
+            <div class="observation-field" id="observation-field" role="img" aria-label="Scatter plot of Asia and global observations" data-aria-en="Scatter plot of Asia and global observations" data-aria-zh="亞洲及全球觀察次數散點圖"></div>
+            <div class="field-axis">
+              <span data-en="Fewer Asia observations" data-zh="較少亞洲觀察">Fewer Asia observations</span>
+              <span data-en="More Asia observations →" data-zh="較多亞洲觀察 →">More Asia observations →</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quiz-section section-shell" id="quiz">
+        <div class="quiz-copy">
+          <p class="eyebrow" data-en="Leaf detective" data-zh="葉子偵探">Leaf detective</p>
+          <h2 data-en="Can you recognize today’s mystery plant?" data-zh="你認得今天的謎樣植物嗎？">Can you recognize today’s mystery plant?</h2>
+          <p data-en="Use the photo and field note, then choose the name that matches. One correct answer grows your streak; a miss reveals the story too."
+            data-zh="看看照片及野外筆記，選出相符的名稱。答對可延續連續答對紀錄；答錯也會揭曉它的故事。">
+            Use the photo and field note, then choose the name that matches. One correct answer grows
+            your streak; a miss reveals the story too.
+          </p>
+          <div class="quiz-score">
+            <span data-en="Your garden streak" data-zh="你的連續答對次數">Your garden streak</span>
+            <strong id="quiz-streak">0</strong>
+          </div>
+          <div class="spaced-review-row">
+            <span><strong id="quiz-due">0</strong> <span data-en="cards due for spaced review" data-zh="張卡片需要間隔複習">cards due for spaced review</span></span>
+            <button class="button button-soft" id="quiz-review-due" type="button" data-en="Review due cards" data-zh="複習到期卡片">Review due cards</button>
+          </div>
+        </div>
+        <article class="quiz-card" id="quiz-card" aria-live="polite"></article>
+      </section>
+
+      <section class="journal-section section-shell" id="journal">
+        <div class="journal-heading">
+          <div>
+            <p class="eyebrow" data-en="Private field journal" data-zh="私人野外筆記">Private field journal</p>
+            <h2 data-en="Keep the plants you meet." data-zh="記下你遇見的植物。">Keep the plants you meet.</h2>
+            <p data-en="Open any plant and choose “Add to field journal.” Dates, places, notes, and optional coordinates stay in this browser."
+              data-zh="打開任何植物並選擇「加入野外筆記」。日期、地點、筆記及可選座標只會保存在此瀏覽器。">
+              Open any plant and choose “Add to field journal.” Dates, places, notes, and optional
+              coordinates stay in this browser.
+            </p>
+          </div>
+          <div class="journal-count-card">
+            <strong id="journal-count">0</strong>
+            <span data-en="journal entries" data-zh="則野外筆記">journal entries</span>
+          </div>
+        </div>
+        <div class="journal-list" id="journal-list"></div>
+      </section>
+
+      <section class="methods section-shell" id="methods">
+        <div class="method-card">
+          <p class="eyebrow" data-en="Field notes &amp; provenance" data-zh="野外筆記與來源">Field notes &amp; provenance</p>
+          <h2 data-en="How this garden grew" data-zh="這座花園如何長成">How this garden grew</h2>
+          <p data-html-en="The collection ranks commonly observed plant species by research-grade iNaturalist observations within the iNaturalist Asia place, while the map also includes nearby checklist regions such as Russia. Together, the field guide covers <strong>Asia and nearby regions</strong>. “Common” means frequently observed by iNaturalist users; it is not a formal ecological abundance census."
+            data-html-zh="本圖鑑按 iNaturalist 亞洲地區的研究級觀察次數，排列常被記錄的植物；地圖亦包括俄羅斯等鄰近地區的名錄。<strong>亞洲及鄰近地區</strong>共同構成本野外指南。「常見」是指較常被 iNaturalist 用戶記錄，並非正式的生態豐度普查。">
+            The collection ranks commonly observed plant species by research-grade iNaturalist observations
+            within the iNaturalist Asia place, while the map also includes nearby checklist regions
+            such as Russia. Together, the field guide covers <strong>Asia and nearby regions</strong>.
+            “Common” means frequently observed by iNaturalist users; it is not a formal ecological
+            abundance census.
+          </p>
+          <p data-html-en="English and Traditional Chinese names come from iNaturalist and Wikidata aliases. Primary Chinese names follow iNaturalist’s zh-TW localization. Short descriptions are based on Wikipedia summaries and remain subject to CC BY-SA attribution. Scientific names follow the taxon records collected on <strong>26 November 2026</strong>."
+            data-html-zh="英文及繁體中文名稱來自 iNaturalist 與 Wikidata 別名；中文主要名稱沿用 iNaturalist 的 zh-TW 本地化。簡短介紹根據 Wikipedia 摘要，仍受 CC BY-SA 署名條款約束。學名依據 <strong>2026 年 11 月 26 日</strong>收集的分類資料。">
+            English and Traditional Chinese names come from iNaturalist and Wikidata aliases. Primary
+            Chinese names follow iNaturalist’s zh-TW localization. Short descriptions are based on
+            Wikipedia summaries and remain subject to CC BY-SA attribution. Scientific names follow the
+            taxon records collected on <strong>26 November 2026</strong>.
+          </p>
+          <p data-en="Growth form, colour, habitat, and special-feature filters are inferred from names and descriptive text. Seasonality shows observation activity, not a guarantee that a plant will be flowering in a given month."
+            data-zh="生長形態、顏色、棲地及特別特徵篩選均由名稱與文字描述推斷。季節圖表顯示的是觀察活動，並不保證植物會在某個月開花。">
+            Growth form, colour, habitat, and special-feature filters are inferred from names and
+            descriptive text. Seasonality shows observation activity, not a guarantee that a plant will
+            be flowering in a given month.
+          </p>
+          <div class="source-links">
+            <a href="https://www.inaturalist.org/places/asia" target="_blank" rel="noreferrer">iNaturalist Asia ↗</a>
+            <a href="https://www.wikidata.org/" target="_blank" rel="noreferrer">Wikidata ↗</a>
+            <a href="https://www.wikipedia.org/" target="_blank" rel="noreferrer">Wikipedia ↗</a>
+            <a href="credits.html" data-en="Credits &amp; reuse →" data-zh="鳴謝與重用 →">Credits &amp; reuse →</a>
+          </div>
+        </div>
+        <div class="method-flower" aria-hidden="true">
+          <span>✿</span>
+          <p data-html-en="Names travel.<br />Plants connect." data-html-zh="名稱會旅行。<br />植物把我們連在一起。">Names travel.<br />Plants connect.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-en="Made for curious walkers, balcony gardeners, and word collectors." data-zh="為好奇的漫步者、露台園丁與文字收藏家而設。">Made for curious walkers, balcony gardeners, and word collectors.</p>
+      <p><a href="review.html" data-en="Review the plant entries →" data-zh="審核植物條目 →">Review the plant entries →</a> · <a href="credits.html" data-en="Credits &amp; acknowledgements →" data-zh="鳴謝與授權 →">Credits &amp; acknowledgements →</a> <span aria-hidden="true">✿</span> Leaf &amp; Bloom Asia</p>
+    </footer>
+
+    <dialog class="plant-dialog" id="plant-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close plant details" data-aria-en="Close plant details" data-aria-zh="關閉植物詳情">×</button>
+      <div class="dialog-content" id="dialog-content"></div>
+    </dialog>
+
+    <dialog class="compare-dialog" id="compare-dialog" aria-labelledby="compare-title">
+      <button class="dialog-close" id="compare-close" type="button" aria-label="Close comparison" data-aria-en="Close comparison" data-aria-zh="關閉對照">×</button>
+      <div class="compare-content" id="compare-content"></div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

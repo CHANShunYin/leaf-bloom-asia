@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Review the Leaf and Bloom Asia plant corpus entry by entry."
+    />
+    <title>Plant review desk · Leaf & Bloom Asia</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <link rel="stylesheet" href="review.css?v=20261218-14" />
+    <script src="plants.js?v=20261218-14" defer></script>
+    <script src="project-docs.js?v=20261218-14" defer></script>
+    <script src="review.js?v=20261218-14" defer></script>
+  </head>
+  <body class="review-page"
+    data-title-en="Plant review desk · Leaf &amp; Bloom Asia"
+    data-title-zh="植物審核工作台 · 葉間亞洲">
+    <div class="page-grain" aria-hidden="true"></div>
+
+    <header class="site-header review-site-header">
+      <a class="brand" href="index.html" aria-label="Return to Leaf and Bloom Asia" data-aria-en="Return to Leaf and Bloom Asia" data-aria-zh="返回葉間亞洲">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small data-en="Plant review desk" data-zh="植物資料校對台">植物資料校對台</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Review navigation" data-aria-en="Review navigation" data-aria-zh="審核工作台導覽">
+        <a href="index.html" data-en="Explorer" data-zh="植物探索">Explorer</a>
+        <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a class="review-nav-active" href="review.html" aria-current="page" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+        <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to night garden">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="review-main">
+      <section class="review-intro">
+        <div>
+          <p class="eyebrow" data-en="Quality control garden" data-zh="品質控制花園">Quality control garden</p>
+          <h1 data-html-en="Check every name, image,<br />and little field note." data-html-zh="核對每個名稱、圖片，<br />以及每則小小的野外筆記。">Check every name, image,<br />and little field note.</h1>
+          <p data-html-en="Work through the collection one plant at a time. For the 500 sampled corpus entries, you can also edit the provisional naming category, add a check note, and mark the pair <strong>human checked</strong>. Everything saves automatically in this browser."
+            data-html-zh="每次審核一種植物。對於抽出的 500 筆語料，你還可以修改暫定命名類別、加入核對備註，並把詞對標示為<strong>已人工核對</strong>。所有變更會自動保存在此瀏覽器。">
+            Work through the collection one plant at a time. For the 500 sampled corpus entries,
+            you can also edit the provisional naming category, add a check note, and mark the pair
+            <strong>human checked</strong>. Everything saves automatically in this browser.
+          </p>
+        </div>
+        <div class="review-keyboard-card">
+          <span class="mini-label" data-en="Quick keys" data-zh="快捷鍵">Quick keys</span>
+          <p data-html-en="<kbd>I</kbd> open source <kbd>C</kbd> ✓ checked + next unchecked" data-html-zh="<kbd>I</kbd> 開啟來源　<kbd>C</kbd> ✓ 已核對並跳至下一筆"> <kbd>I</kbd> open source <kbd>C</kbd> ✓ checked + next unchecked</p>
+          <p data-html-en="<kbd>Y</kbd> approve <kbd>N</kbd> flag" data-html-zh="<kbd>Y</kbd> 通過　<kbd>N</kbd> 標記問題"> <kbd>Y</kbd> approve <kbd>N</kbd> flag</p>
+          <p data-html-en="<kbd>1</kbd>–<kbd>5</kbd> quality rating <kbd>←</kbd><kbd>→</kbd> browse" data-html-zh="<kbd>1</kbd>–<kbd>5</kbd> 品質評分　<kbd>←</kbd><kbd>→</kbd> 瀏覽"> <kbd>1</kbd>–<kbd>5</kbd> quality rating <kbd>←</kbd><kbd>→</kbd> browse</p>
+        </div>
+      </section>
+
+      <section class="review-progress" aria-label="Review progress">
+        <div class="review-progress-heading">
+          <div>
+            <span class="mini-label" data-en="Review progress" data-zh="審核進度">Review progress</span>
+            <strong id="review-progress-label">0 of 1,800 quality decisions</strong>
+          </div>
+          <span id="review-saved-state" class="save-state" aria-live="polite">Saved locally</span>
+        </div>
+        <div
+          class="review-progress-track"
+          role="progressbar"
+          aria-label="Entries reviewed" data-aria-en="Entries reviewed" data-aria-zh="已審核條目"
+          aria-valuemin="0"
+          aria-valuemax="1800"
+          aria-valuenow="0"
+          id="review-progress-bar"
+        >
+          <span id="review-progress-fill"></span>
+        </div>
+        <p id="corpus-progress" class="corpus-progress" aria-live="polite">
+          <span>Corpus: 51 / 500 human-checked</span>
+        </p>
+        <div class="review-metrics">
+          <div class="review-metric">
+            <span class="metric-icon metric-yes" aria-hidden="true">✓</span>
+            <strong id="metric-yes">0</strong>
+            <small data-en="approved" data-zh="已通過">approved</small>
+          </div>
+          <div class="review-metric">
+            <span class="metric-icon metric-no" aria-hidden="true">×</span>
+            <strong id="metric-no">0</strong>
+            <small data-en="needs fixes" data-zh="需要修正">needs fixes</small>
+          </div>
+          <div class="review-metric">
+            <span class="metric-icon metric-rating" aria-hidden="true">★</span>
+            <strong id="metric-avg">—</strong>
+            <small data-en="average quality" data-zh="平均品質">average quality</small>
+          </div>
+          <div class="review-metric">
+            <span class="metric-icon metric-note" aria-hidden="true">✎</span>
+            <strong id="metric-gaps">358</strong>
+            <small data-en="missing descriptions" data-zh="缺少簡介">missing descriptions</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="review-toolbar" aria-label="Review filters" data-aria-en="Review filters" data-aria-zh="審核篩選">
+        <form class="search-panel review-search" id="review-search" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <label class="sr-only" for="review-query" data-en="Search entries to review" data-zh="搜尋要審核的條目">Search entries to review</label>
+          <input id="review-query" type="search" autocomplete="off" placeholder="Find a name, alias, or ID…"
+            data-placeholder-en="Find a name, alias, or ID…" data-placeholder-zh="尋找名稱、別名或編號…" />
+          <button class="clear-search" id="review-clear" type="button" aria-label="Clear review search" data-aria-en="Clear review search" data-aria-zh="清除審核搜尋" hidden>×</button>
+        </form>
+        <label class="review-filter-control">
+          <span data-en="Queue" data-zh="佇列">Queue</span>
+          <select id="review-filter">
+            <optgroup label="Botanical quality review" data-label-en="Botanical quality review" data-label-zh="植物品質審核">
+              <option value="all" data-en="All entries" data-zh="所有條目">All entries</option>
+              <option value="unreviewed" data-en="Unreviewed" data-zh="未審核">Unreviewed</option>
+              <option value="yes" data-en="✓ Approved" data-zh="✓ 已通過">✓ Approved</option>
+              <option value="no" data-en="× Needs fixes" data-zh="× 需要修正">× Needs fixes</option>
+              <option value="missing-description" data-en="Missing descriptions" data-zh="缺少簡介">Missing descriptions</option>
+              <option value="has-aliases" data-en="Has Chinese aliases" data-zh="有中文別名">Has Chinese aliases</option>
+            </optgroup>
+            <optgroup label="Corpus review sets" data-label-en="Corpus review sets" data-label-zh="語料核對集合">
+              <option value="corpus-500" data-en="500-entry corpus sample" data-zh="500 筆語料樣本">500-entry corpus sample</option>
+              <option value="human-checked" data-en="✓ Completed 51-entry check" data-zh="✓ 已完成的 51 筆核對">✓ Completed 51-entry check</option>
+              <option value="manual-check" data-en="Fixed-seed audit subset (24 of 50 checked)" data-zh="固定種子核對子集（50 筆中已核對 24 筆）">Fixed-seed audit subset (24 of 50 checked)</option>
+              <option value="human-unchecked" data-en="× Not yet human-checked (449 of 500)" data-zh="× 尚未人工核對（500 筆中有 449 筆）">× Not yet human-checked (449 of 500)</option>
+            </optgroup>
+            <optgroup label="Draft category" data-label-en="Draft category" data-label-zh="暫定類別">
+              <option value="cat:direct_description" data-en="01 · Direct &amp; descriptive" data-zh="01 · 直接描述對應">01 · Direct &amp; descriptive</option>
+              <option value="cat:reframed_description" data-en="02 · Reframed, but still descriptive" data-zh="02 · 描述重點轉移">02 · Reframed, but still descriptive</option>
+              <option value="cat:figurative_cultural" data-en="03 · Figurative or culturally motivated" data-zh="03 · 比喻或文化聯想對應">03 · Figurative or culturally motivated</option>
+              <option value="cat:phonetic_loan" data-en="04 · Phonetic (sound-based) or hybrid loan" data-zh="04 · 音譯、音意合譯或借用對應">04 · Phonetic (sound-based) or hybrid loan</option>
+              <option value="cat:unclear_unresolved" data-en="05 · Unclear or unresolved" data-zh="05 · 不清楚或未解決的對應">05 · Unclear or unresolved</option>
+            </optgroup>
+          </select>
+        </label>
+        <label class="auto-advance-control">
+          <input type="checkbox" id="auto-advance" />
+          <span data-en="Advance after ✓/×" data-zh="按 ✓／× 後自動前往下一筆">Advance after ✓/×</span>
+        </label>
+        <button class="button button-primary" id="export-review" type="button" data-en="Download CSV" data-zh="下載 CSV">Download CSV</button>
+        <button class="text-button review-clear-all" id="clear-review" type="button" data-en="Clear local edits" data-zh="清除本機修訂">Clear local edits</button>
+      </section>
+
+      <section class="review-workspace">
+        <aside class="review-queue" aria-label="Review queue" data-aria-en="Review queue" data-aria-zh="審核佇列">
+          <div class="queue-heading">
+            <div>
+              <strong id="queue-title">All entries</strong>
+              <span id="queue-count">1,800</span>
+            </div>
+            <span class="queue-hint" data-en="Select an entry" data-zh="選取一個條目">Select an entry</span>
+          </div>
+          <div class="review-list" id="review-list"></div>
+        </aside>
+        <section class="review-editor" id="review-editor" aria-live="polite"></section>
+      </section>
+
+      <p class="review-footnote" data-en="Review data stays in this browser until you clear it or download the CSV. Clear decisions removes every ✓, ×, rating, and note saved in this browser."
+        data-zh="審核資料會保留在此瀏覽器，直到你清除或下載 CSV。清除決定會移除所有已儲存在此瀏覽器的 ✓、×、評分及備註。">
+        Review data stays in this browser until you clear it or download the CSV. Clear decisions
+        removes every ✓, ×, rating, and note saved in this browser.
+      </p>
+    </main>
+
+    <div class="toast" id="review-toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

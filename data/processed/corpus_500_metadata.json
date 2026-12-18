@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "created_date": "2026-12-18",
+  "title": "English–Traditional Chinese Plant-Name Correspondence Corpus",
+  "unit": "One English primary common name paired with one Traditional Chinese primary name for the same iNaturalist taxon.",
+  "sampling": {
+    "frame": "The frozen 1,800-row file data/processed/asian_plants_en_zh_hant.csv, ranked by research-grade iNaturalist observations in Asia.",
+    "method": "Simple random sample without replacement using Python random.Random(seed).sample over rows sorted as stored in the frame.",
+    "seed": 2026,
+    "sample_size": 500,
+    "frame_size": 1800,
+    "inclusion_rule": "No additional filters; every row in the frozen 1,800-entry frame had a non-empty English and Traditional Chinese primary name and a taxon link.",
+    "python": "3.12"
+  },
+  "manual_check": {
+    "protocol": "Check each flagged entry against the linked iNaturalist taxon page and Wikidata/Wikipedia records; confirm both names, category, and any notes. Set human_checked to yes only after checking.",
+    "seed": 2027,
+    "sample_size": 50,
+    "field_to_tick": "manual_check_sample",
+    "checked_so_far": 51,
+    "errors_found": 9,
+    "review_export": "corpus_review_2026-12-17 (3).csv",
+    "random_subset_checked": 24,
+    "additional_corpus_entries_checked": 27,
+    "human_checked_total": 51,
+    "category_revisions": 7,
+    "category_revision_ids": [
+      "C0131",
+      "C0178",
+      "C0183",
+      "C0195",
+      "C0245",
+      "C0279",
+      "C0313"
+    ],
+    "flagged_needs_correction": 0,
+    "flagged_needs_correction_ids": [],
+    "manual_check_status": "complete_per_student_report",
+    "manual_check_method": "The student reports that all 51 checked entries were encountered by scrolling and clicking at random: 24 belong to the fixed-seed 50-entry subset and 27 are additional random-browsing entries. The two sets are combined for the completed 51-entry manual check. The initial 50-entry subset remains seed-reproducible; the 27-entry supplement is reproducible only as an unconstrained browsing set.",
+    "fixed_seed_subset_unchecked": 26,
+    "random_browsing_entries_checked": 27,
+    "manual_check_completed": true,
+    "error_rate": 0.1765,
+    "review_flags_raised": 2,
+    "review_flags_raised_ids": [
+      "C0040",
+      "C0282"
+    ],
+    "name_corrections_integrated": 2,
+    "name_correction_ids": [
+      "C0040",
+      "C0282"
+    ]
+  },
+  "provenance": {
+    "source_corpus": "iNaturalist Asia plant-name snapshot",
+    "snapshot_date": "2026-11-26",
+    "base_url": "https://www.inaturalist.org/taxa/{inat_taxon_id}",
+    "secondary_name_sources": [
+      "Wikidata aliases",
+      "Chinese Wikipedia summary aliases normalized with OpenCC, with source strings protected"
+    ]
+  },
+  "annotation": {
+    "status": "Manually checked set complete per student report: 51 of 500 entries checked; 9 errors reported",
+    "codebook_version": "1.1",
+    "human_checked_yes": 51,
+    "human_checked_no": 449,
+    "category_counts": {
+      "direct_description": 72,
+      "reframed_description": 117,
+      "figurative_cultural": 3,
+      "phonetic_loan": 1,
+      "unclear_unresolved": 307
+    },
+    "confidence_counts": {
+      "high": 24,
+      "low": 406,
+      "medium": 70
+    },
+    "category_revisions": 7,
+    "flagged_needs_correction": 0,
+    "manual_check_completed": true,
+    "errors_found": 9,
+    "verification_note": "Completed manual check: 51 entries (24 from the fixed-seed subset plus 27 encountered during randomised browsing). The student reports 9 errors out of 51 (17.6%): 7 category revisions and 2 reviewer-flagged name corrections. Both suggested name corrections were integrated into the processed corpus CSV and website copies.",
+    "review_flags_raised": 2,
+    "name_corrections_integrated": 2
+  },
+  "fields": {
+    "source_text": "English primary common name from the frozen table.",
+    "target_text": "Traditional Chinese primary name from the frozen table (traditional characters preserved, including any listed alternatives).",
+    "source": "Human-readable provenance string containing corpus name, iNaturalist taxon ID, Wikidata ID, snapshot date, and URL.",
+    "category": "Current category after student verification and revision.",
+    "human_checked": "yes after the student personally checked the entry against its source; no otherwise.",
+    "manual_check_sample": "yes marks the fixed-seed 50-entry subset reserved for required personal verification.",
+    "ai_category": "Original rule-assisted category before student edits.",
+    "name_correction_status": "integrated when the student's suggested primary-name correction has been applied to the processed corpus; empty otherwise.",
+    "name_correction_note": "Record of an integrated primary-name correction and any former names retained as aliases."
+  }
+}

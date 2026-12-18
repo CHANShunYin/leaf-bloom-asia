@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learning report for the Leaf and Bloom Asia English–Traditional Chinese plant-name corpus."
+    />
+    <title>Learning report · Leaf & Bloom Asia</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <script src="project-docs.js?v=20261218-14" defer></script>
+  </head>
+  <body
+    data-title-en="Learning report · Leaf & Bloom Asia"
+    data-title-zh="學習報告 · 葉間亞洲"
+  >
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Leaf and Bloom Asia home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small>雙語植物名稱語料庫</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-en="Explorer" data-zh="植物探索">Explorer</a>
+        <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a href="review.html" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to night garden">☾</button>
+      </div>
+    </header>
+
+    <nav class="project-doc-links" aria-label="Project documents">
+      <span data-en="Project pages" data-zh="專題頁面">Project pages</span>
+      <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+      <a href="report.html" aria-current="page" data-en="Learning report" data-zh="學習報告">Learning report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="分類準則">Codebook</a>
+      <a href="ai-use.html" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</a>
+      <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+    </nav>
+
+    <main class="doc-main">
+      <header class="doc-hero">
+        <div class="doc-hero-copy">
+          <span class="draft-badge" data-en="Completed report · 2026-12-18" data-zh="完成報告 · 2026-12-18">Completed report · 2026-12-18</span>
+          <p class="eyebrow" data-en="Learning report" data-zh="學習報告">Learning report</p>
+          <h1 data-en="Naming nature in two languages" data-zh="以兩種語言命名自然">Naming nature in two languages</h1>
+          <p
+            data-en="How English and Traditional Chinese plant names correspond, diverge, and sometimes resist direct translation."
+            data-zh="探討英文與繁體中文植物名稱如何對應、分歧，以及有時為何難以直譯。"
+          >How English and Traditional Chinese plant names correspond, diverge, and sometimes resist direct translation.</p>
+        </div>
+        <div class="doc-hero-note">
+          <span data-en="Version 1.1 · 2026-12-18" data-zh="版本 1.1 · 2026-12-18">Version 1.1 · 2026-12-18</span>
+        </div>
+      </header>
+
+      <div class="doc-layout">
+        <aside class="doc-sidebar" aria-label="Report contents">
+          <strong data-en="Report contents" data-zh="報告目錄">Report contents</strong>
+          <a href="#origin" data-href-en="#origin" data-href-zh="#origin-zh" data-en="1. Origin" data-zh="1. 緣起">1. Origin</a>
+          <a href="#background" data-href-en="#background" data-href-zh="#background-zh" data-en="2. Background" data-zh="2. 背景">2. Background</a>
+          <a href="#gap" data-href-en="#gap" data-href-zh="#gap-zh" data-en="3. Gap" data-zh="3. 研究缺口">3. Gap</a>
+          <a href="#questions" data-href-en="#questions" data-href-zh="#questions-zh" data-en="4. Questions" data-zh="4. 研究問題">4. Questions</a>
+          <a href="#method" data-href-en="#method" data-href-zh="#method-zh" data-en="5. Method" data-zh="5. 方法">5. Method</a>
+          <a href="#analysis" data-href-en="#analysis" data-href-zh="#analysis-zh" data-en="6. Analysis" data-zh="6. 分析">6. Analysis</a>
+          <a href="#conclusion" data-href-en="#conclusion" data-href-zh="#conclusion-zh" data-en="7. Conclusion" data-zh="7. 結論">7. Conclusion</a>
+          <a href="#reflection" data-href-en="#reflection" data-href-zh="#reflection-zh" data-en="8. Reflection" data-zh="8. 反思">8. Reflection</a>
+        </aside>
+
+        <article class="doc-content">
+          <div data-lang-block="en">
+            <section class="doc-section" id="origin">
+              <h2>1. Origin</h2>
+              <p>
+                The project began when I asked ChatGPT to help me scrape publicly available plant
+                entries from the internet. I wanted to examine how English and Traditional Chinese
+                plant names correspond across a large, traceable collection without assuming that
+                one language simply translates the other. I also wanted to include interactive
+                features and visualisation methods for fun browsing and learning, so the corpus
+                would feel inviting to explore rather than like a static database.
+              </p>
+              <p>
+                The result is Leaf &amp; Bloom Asia, a bilingual field-guide prototype built around
+                plant names, photographs, identifying clues, and traceable source records.
+              </p>
+              <figure class="report-figure report-figure-photo">
+                <img
+                  src="images/hero-ginger.jpeg"
+                  alt="White butterfly ginger lily flowers growing against dark green foliage."
+                  width="500"
+                  height="375"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>Figure 1.</strong> Butterfly ginger lily (<em>Hedychium coronarium</em> /
+                  野薑花). Photo: 葉子 via iNaturalist, CC0.
+                </figcaption>
+              </figure>
+            </section>
+
+            <section class="doc-section" id="background">
+              <h2>2. Background</h2>
+              <p>
+                Plant names sit between observation and classification. English common names often
+                foreground colour, shape, region, or use. Traditional Chinese names can encode similar
+                information, established regional conventions, or culturally specific associations.
+                Scientific names provide a separate taxonomic reference point.
+              </p>
+              <p>
+                Translation studies offers useful concepts for comparing these names: equivalence,
+                direct and oblique procedures, modulation, and descriptive translation. Terminology
+                work adds a further requirement: a correspondence must first be checked against the
+                underlying concept or taxon.
+              </p>
+            </section>
+
+            <section class="doc-section" id="gap">
+              <h2>3. Gap</h2>
+              <p>
+                Existing plant resources tend to separate authoritative taxonomy, community
+                observations, photographs, and bilingual common names. A learner may need several
+                sites to identify one plant and then has little support for comparing how its names
+                work across languages.
+              </p>
+              <p>
+                This project addresses that gap by joining English and Traditional Chinese plant terms
+                with source evidence in one static interface. Its analytical focus is the pattern of
+                correspondence between those names, not an exhaustive botanical catalogue.
+              </p>
+            </section>
+
+            <section class="doc-section" id="questions">
+              <h2>4. Questions</h2>
+              <ol>
+                <li>How transparently do English plant names correspond to Traditional Chinese names?</li>
+                <li>Which naming strategies occur most often in the sample?</li>
+                <li>How do name length and semantic transparency relate?</li>
+                <li>What ambiguities arise when common names are treated as translation equivalents?</li>
+                <li>How much of the dataset can be verified confidently against traceable sources?</li>
+              </ol>
+            </section>
+
+            <section class="doc-section" id="method">
+              <h2>5. Method</h2>
+              <h3>Corpus frame and sampling</h3>
+              <p>
+                The sampling frame is the frozen snapshot of 1,800 unique plant species with complete
+                English and Traditional Chinese primary names (26 November 2026). A simple random
+                sample without replacement was drawn with Python <code>random.Random(2026)</code>:
+                <strong>500 entries, seed 2026, no additional exclusions</strong>. The script
+                <code>build_required_corpus.py</code>, the full 500-row CSV, the browser JSON and the
+                sampling metadata are retained so the sample can be reproduced.
+              </p>
+              <p>
+                The sampling step itself rejected <strong>0 of the 1,800 candidates</strong>: every
+                row in the frozen frame already had a non-empty English primary name, Traditional
+                Chinese primary name, scientific name and taxon link, and no further filter was
+                applied before the fixed-seed draw. At the earlier collection stage, the scraper
+                requested 2,800 candidate taxa (the target of 1,800 plus a 1,000-candidate buffer)
+                and stopped after retaining the first 1,800 complete rows. Candidates missing a
+                required primary name or scientific name were skipped during that collection stage;
+                the unused buffer is not counted as a sampling rejection.
+              </p>
+              <div class="doc-callout">
+                <strong>Completed manual-review record</strong>
+                <p>
+                  <strong>51 entries</strong> were manually checked and the student reported
+                  <strong>9 errors out of 51 (17.6%)</strong>. Of the 51 checked entries, 24 belong
+                  to the fixed-seed 50-entry audit subset selected with Python
+                  <code>random.Random(2027)</code>; the other 27 were additional entries encountered
+                  by the student through randomised scrolling and clicking in the Review Desk. The
+                  student treats the combined set as the completed random-browsing audit. Because the
+                  27-entry supplement is not reproducible from the seed alone, it is reported
+                  separately rather than presented as an exhausted fixed-seed sample.
+                </p>
+              </div>
+              <p>
+                The nine reported errors consist of <strong>seven category revisions</strong> and
+                <strong>two reviewer-flagged name corrections</strong>: C0040 Coralberry was changed
+                from 大羅傘 to 硃砂根, and C0282 common water hyacinth was changed from 布袋蓮 to
+                鳳眼藍. Both suggested changes are integrated in the processed 500-row corpus CSV
+                (<code>data/processed/corpus_500_en_zh_hant.csv</code>) and propagated to the website
+                copies; the former names are retained as aliases.
+              </p>
+              <table class="doc-table">
+                <thead>
+                  <tr><th>Required field</th><th>Content in the 500-entry corpus</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>source_text</code></td><td>English common name.</td></tr>
+                  <tr><td><code>target_text</code></td><td>Traditional Chinese common name.</td></tr>
+                  <tr><td><code>source</code></td><td>Corpus name, iNaturalist taxon ID, Wikidata ID where linked, snapshot date (2026-11-26), and taxon URL; supporting fields separate corpus, ID, date, and URL.</td></tr>
+                  <tr><td><code>category</code></td><td>Naming correspondence category from the published codebook.</td></tr>
+                  <tr><td><code>human_checked</code></td><td><code>yes</code> only after personal verification against the source.</td></tr>
+                  <tr><td><code>unit</code></td><td><code>term</code>; each row contains one English–Chinese name pair linked to one taxon.</td></tr>
+                </tbody>
+              </table>
+              <h3>Cleaning and annotation</h3>
+              <p>
+                The frozen frame already contained unique taxon IDs and complete primary names, so
+                sampling required no extra exclusions. The corpus builder writes
+                <code>data/processed/corpus_500_en_zh_hant.csv</code>, <code>site/data/corpus_500.json</code>
+                and browser-ready <code>site/corpus.js</code>. Besides the five required fields it
+                stores the scientific name, aliases, provenance links, rule rationale, confidence,
+                and <code>manual_check_sample</code> flag. The review desk can edit a provisional
+                category, add a corpus note, mark <code>human_checked = yes</code>, and export the
+                resulting CSV. A fixed random subset of 50 entries is reserved for the required
+                personal source check; only the student may mark those entries checked.
+              </p>
+              <p>
+                Codebook version 1.1 has five categories. AI drafted the initial definitions, decision
+                rules, examples and the initial rule-assisted labels; the student then applied the
+                scheme during the 51-entry review, revising seven categories and flagging two names.
+                In version 1.1 the student rewrote the five category descriptions in their own
+                words. The change log below is reproduced from the Codebook page beside the manual
+                check so the analytical decisions remain auditable. The remaining 449 entries
+                retain provisional AI labels and are identified as such throughout the interface.
+              </p>
+              <h3>Codebook change log</h3>
+              <p>
+                This is the complete log of changes to the coding scheme and the reason for each
+                change; it sits alongside the manual-review record as evidence of how the categories
+                were tested and revised.
+              </p>
+              <table class="doc-table">
+                <thead><tr><th>Date</th><th>Version</th><th>Change</th><th>Reason</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-12-12</td><td>0.1</td><td>Initial four-category version: transparent description, reframed description, conventional/opaque, unresolved.</td><td>First AI-assisted framework; not yet piloted by the student.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.2</td><td>Expanded to six categories: separated figurative/cultural naming and phonetic/hybrid loans, and moved unresolved alignments to a quality-control category (06). Added a decision order, second positive examples, a worked-cases table, and provisional labels with confidence and rationale.</td><td>Desk-check against the frozen corpus showed that metaphor/cultural motivation and loan forms needed their own homes, while multi-name target strings were alignment problems rather than translation strategies. This is still an AI-assisted desk revision, not the student’s independent pilot.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.3</td><td>Merged old categories 04 (conventional or opaque correspondence) and 06 (non-equivalent or unresolved alignment) into the new category 05, “Unclear or unresolved correspondence”. Moved phonetic or hybrid loans to category 04 and retained all other categories.</td><td>The student found the distinction between an opaque established pair and an unresolved alignment difficult to apply reliably. Combining them simplifies the residual category while keeping the analytical categories 01–04 distinct.</td></tr>
+                  <tr><td>2026-12-18</td><td>0.4</td><td>Renamed the English category labels: 01 Direct &amp; descriptive; 02 Reframed, but still descriptive; 03 Figurative or culturally motivated; 04 Phonetic (sound-based) or hybrid loan; 05 Unclear or unresolved.</td><td>The student preferred shorter, clearer English labels. Category definitions, numbers, Chinese names, and entry assignments remain unchanged.</td></tr>
+                  <tr><td>2026-12-18</td><td>1.0</td><td>Retained all five categories and decision rules after the completed 51-entry manual check. Recorded 7 student category revisions, 2 names flagged for correction, and 9 reported errors out of 51 (17.6%).</td><td>The coding scheme was tested in use across the completed review set (24 fixed-seed entries plus 27 random-browsing entries); the student retained the five-category structure with no further definition changes.</td></tr>
+                  <tr><td>2026-12-18</td><td>1.1</td><td>Rewrote the descriptions for categories 01–05 in the student's own words, with matching Traditional Chinese descriptions.</td><td>The student replaced the AI-written category definitions with their own wording while retaining the category names, decision rules, examples and coded entries.</td></tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="doc-section" id="analysis">
+              <h2>6. Analysis</h2>
+              <p>
+                The Corpus Lab makes the analysis inspectable rather than static. Its three
+                interactive visualisations and the corpus data grid share one search state: a
+                keyword, category, checking status, or click on a mark updates the other views and
+                is written to the URL. The findings below describe the full 500-entry sample after
+                the seven manual category revisions.
+              </p>
+              <h3>Bilingual Name-Component Network</h3>
+              <p>
+                <strong>Caption:</strong> Which English and Chinese name components recur together
+                across the sampled plant terms?
+              </p>
+              <p>
+                This relational view connects frequent English words in <code>source_text</code>
+                to Traditional Chinese characters that occur in the same <code>target_text</code>.
+                Generic plant words and classifier characters such as 草、花、樹、木、藤、葉、子 are
+                removed, and the reader can adjust both the number of terms per language and the
+                minimum link weight. At the default setting of 12 terms per language and minimum
+                weight 1, the graph shows 29 co-occurrence links. The strongest links are
+                <em>fern–蕨</em> (8 name pairs), <em>red–紅</em> (5), and weight-3 links including
+                <em>taiwan–山</em>, <em>orchid–紫</em>, <em>fern–毛</em> and <em>yellow–黃</em>.
+                Raising the weight threshold isolates repeated correspondences such as colour and
+                plant-form cues. An edge means co-occurrence within a name pair, not proof that one
+                word translates the other.
+              </p>
+              <figure class="report-figure report-figure-chart">
+                <img
+                  src="images/report/name-component-network.png"
+                  alt="Bilingual component network with English words on the left and Traditional Chinese characters on the right, joined by weighted co-occurrence links."
+                  width="1160"
+                  height="1560"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>Figure 2.</strong> Bilingual Name-Component Network at its default
+                  settings: 12 English terms and 11 active Chinese characters connected by 29
+                  co-occurrence links.
+                </figcaption>
+              </figure>
+              <h3>Naming-Strategy Treemap</h3>
+              <p>
+                <strong>Caption:</strong> How is the corpus distributed across the codebook’s naming
+                strategies?
+              </p>
+              <p>
+                Each outer block is a codebook category and its area is proportional to the number
+                of filtered entries. Each category is split into human-checked and AI-provisional
+                sub-blocks, making the uneven state of verification visible. In the complete corpus,
+                <strong>Unclear or unresolved</strong> is the largest category with 307 entries
+                (61.4%), followed by <strong>Reframed, but still descriptive</strong> with 117
+                (23.4%) and <strong>Direct &amp; descriptive</strong> with 72 (14.4%).
+                <strong>Figurative or culturally motivated</strong> has 3 entries (0.6%) and
+                <strong>Phonetic or hybrid loan</strong> has 1 (0.2%). Among the 51 human-checked
+                entries, 34 are currently coded as unclear, 12 reframed, 3 direct and 2 figurative;
+                no checked entry is currently phonetic. The size of the residual category is an
+                important finding: most pairs are either opaque conventions or cannot yet be linked
+                confidently through the visible name evidence.
+              </p>
+              <figure class="report-figure report-figure-chart">
+                <img
+                  src="images/report/naming-strategy-treemap.png"
+                  alt="Treemap showing the five naming strategies, with larger blocks for unclear and reframed names and each category split into checked and AI-provisional entries."
+                  width="1160"
+                  height="1560"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>Figure 3.</strong> Naming-Strategy Treemap showing category volume and the
+                  distribution of human-checked and AI-provisional entries.
+                </figcaption>
+              </figure>
+              <table class="doc-table">
+                <thead><tr><th>Current category</th><th>All entries</th><th>Share</th><th>Human-checked</th></tr></thead>
+                <tbody>
+                  <tr><td>01 Direct &amp; descriptive</td><td>72</td><td>14.4%</td><td>3</td></tr>
+                  <tr><td>02 Reframed, but still descriptive</td><td>117</td><td>23.4%</td><td>12</td></tr>
+                  <tr><td>03 Figurative or culturally motivated</td><td>3</td><td>0.6%</td><td>2</td></tr>
+                  <tr><td>04 Phonetic or hybrid loan</td><td>1</td><td>0.2%</td><td>0</td></tr>
+                  <tr><td>05 Unclear or unresolved</td><td>307</td><td>61.4%</td><td>34</td></tr>
+                </tbody>
+              </table>
+              <h3>Term-Length Scatterplot</h3>
+              <p>
+                <strong>Caption:</strong> How does English term length relate to Chinese character
+                length for different naming strategies?
+              </p>
+              <p>
+                Each point is one entry, positioned by the number of English words in
+                <code>source_text</code> and the number of Chinese characters in
+                <code>target_text</code> and coloured by category; heavier outlines mark
+                human-checked entries. Across all 500 entries, the mean is 2.05 English words and
+                3.63 Chinese characters. The most crowded cell is two English words with three
+                Chinese characters (143 entries, 28.6%). The Pearson correlation between the two
+                lengths is only <strong>r = +0.13</strong>, a weak positive association. It is
+                close to zero within Direct (<em>r</em> = −0.01) and Reframed (<em>r</em> = 0.02)
+                entries, and modest within Unclear (0.13). Mean lengths are similar across the
+                three largest strategies (Direct 2.21 words / 4.08 characters; Reframed 2.27 /
+                3.74; Unclear 1.92 / 3.49). Length therefore does not predict naming strategy well:
+                the chart is useful mainly for showing enormous overlap and for finding outlier
+                entries to inspect.
+              </p>
+              <figure class="report-figure report-figure-chart report-figure-wide">
+                <img
+                  src="images/report/term-length-scatterplot.png"
+                  alt="Scatterplot of English word count against Traditional Chinese character count, coloured by naming strategy and outlined for human-checked entries."
+                  width="2356"
+                  height="1552"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>Figure 4.</strong> Term-Length Scatterplot for all 500 entries, showing
+                  the weak positive relationship between English word count and Chinese character
+                  count (r = +0.13).
+                </figcaption>
+              </figure>
+              <h3>Corpus Data Grid</h3>
+              <p>
+                <strong>Caption:</strong> Which verified entry pairs support each category
+                interpretation?
+              </p>
+              <p>
+                The tabular view shows and exports exactly the filtered corpus used by every chart.
+                It supports keyword search, category and checking filters, review-set filters,
+                column sorting, pagination, entry-level provenance and notes, and CSV export.
+                Clicking a scatter point or network node writes a search term into this table; a
+                treemap block writes its category and checking status. This makes every chart claim
+                traceable back to individual bilingual pairs and source URLs.
+              </p>
+            </section>
+
+            <section class="doc-section" id="conclusion">
+              <h2>7. Conclusion</h2>
+              <p>
+                The corpus does not support a simple claim that English and Traditional Chinese
+                plant names are mostly literal translations of one another. Only 14.4% are coded as
+                direct and descriptive; another 23.4% retain description while shifting its focus.
+                The largest share, 61.4%, is unclear or unresolved under the available name evidence,
+                showing how often common names are opaque conventions or imperfect cross-lingual
+                alignments. Figurative and phonetic strategies are rare in this Asian plant sample
+                (0.6% and 0.2%), though the very small counts mean they should be read as observed
+                cases rather than stable population estimates.
+              </p>
+              <p>
+                Term length is a weak signal: English word count and Chinese character count
+                correlate only at <em>r</em> = +0.13 overall. The manual audit adds a reliability
+                check: 51 entries were checked, 9 errors were reported (17.6%), comprising seven
+                category revisions and two integrated name corrections. The remaining 449 provisional labels and
+                the 27 non-seed-reproducible random-browsing supplement limit how far the results
+                can be generalised. Within those limits, the project shows that bilingual plant
+                names are better studied as documented correspondences shaped by observation,
+                convention and classification than as automatic translation equivalents.
+              </p>
+            </section>
+
+            <section class="doc-section" id="reflection">
+              <h2>8. Reflection</h2>
+              <p>
+                Building this project showed me that it can be useful to look up the meanings behind
+                common English plant names as well as Chinese equivalents. Naming inspiration can
+                come from people, animals, appearance, traits, and even folklore. This shows how
+                creative and playful humans can be, and I noticed this especially among the names
+                that ended up in category 5, where some names seem almost unhinged or have no obvious
+                equivalent at first glance. At the same time, the project exposed a central risk:
+                bilingual common names can identify the same plant without being direct
+                translations, so I treat them as naming correspondences supported by taxonomy rather
+                than evidence of a translation direction.
+              </p>
+              <p>
+                The review also exposed the limits of the residual “Unclear or unresolved” category:
+                it usefully captures opacity and alignment problems, but its breadth means it needs
+                finer qualitative coding in future work. A second limitation is sampling. The
+                original 500-entry corpus is seed-reproducible, but only 24 of the fixed-seed
+                manual-check subset were checked; the 27 additional entries selected during
+                randomised browsing bring the audit to 51 and are recorded transparently because
+                they cannot be reproduced from a seed alone. Finally, word and character counts are
+                deliberately simple surface measures and cannot capture semantic transparency.
+                These limitations are reported alongside the findings so the visualisations are not
+                asked to carry more evidential weight than the data can support.
+              </p>
+            </section>
+          </div>
+
+          <div data-lang-block="zh" hidden>
+            <section class="doc-section" id="origin-zh">
+              <h2>1. 緣起</h2>
+              <p>
+                本專案始於我請 ChatGPT 協助爬取互聯網上公開的植物條目。我希望透過一個龐大而可追溯的收藏，探討英文與繁體中文植物名稱如何對應，同時不假定一種語言必然直接翻譯成另一種語言。我亦希望加入互動功能及多元視覺化方法，讓瀏覽和學習更有趣，令這個語料庫像一座可以遊玩的資料花園，而不只是靜態資料庫。
+              </p>
+              <p>
+                最終成果是「葉間亞洲」：一個以植物名稱、照片、辨識線索和可追溯來源紀錄為核心的雙語植物圖鑑原型。
+              </p>
+              <figure class="report-figure report-figure-photo">
+                <img
+                  src="images/hero-ginger.jpeg"
+                  alt="深綠色葉片前的白色野薑花。"
+                  width="500"
+                  height="375"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>圖一。</strong> 野薑花（<em>Hedychium coronarium</em>）。照片：葉子，來自 iNaturalist，CC0。
+                </figcaption>
+              </figure>
+            </section>
+
+            <section class="doc-section" id="background-zh">
+              <h2>2. 背景</h2>
+              <p>
+                植物名稱介於觀察與分類之間。英文俗名常突出顏色、形狀、產地或用途。繁體中文名稱可能包含相似的資訊，也可能反映既定的地區慣例或文化聯想。學名則提供另一套分類參照。
+              </p>
+              <p>
+                翻譯研究中的對等、直接與間接翻譯程序、調整法及描述性翻譯，皆有助比較這些名稱。術語研究亦提醒我們：名稱對應必須先通過分類概念或物種身分的核對。
+              </p>
+            </section>
+
+            <section class="doc-section" id="gap-zh">
+              <h2>3. 研究缺口</h2>
+              <p>
+                現有植物資源往往把分類資料、社群觀察、照片和雙語俗名分開呈現。學習者可能需要在幾個網站之間切換，才能辨認一種植物，之後亦少有工具協助比較其跨語言命名方式。
+              </p>
+              <p>
+                本專案在同一個靜態介面中連結英文和繁體中文植物詞語與來源證據。分析重點是名稱之間的對應模式，而非建立完整植物目錄。
+              </p>
+            </section>
+
+            <section class="doc-section" id="questions-zh">
+              <h2>4. 研究問題</h2>
+              <ol>
+                <li>英文植物名稱與繁體中文名稱之間有多透明？</li>
+                <li>樣本中最常見的命名策略是甚麼？</li>
+                <li>名稱長度與語義透明度之間有何關係？</li>
+                <li>把俗名視為翻譯對等時，會出現哪些歧義？</li>
+                <li>多少資料能夠依據可追溯來源得到可靠核實？</li>
+              </ol>
+            </section>
+
+            <section class="doc-section" id="method-zh">
+              <h2>5. 方法</h2>
+              <h3>語料範圍與抽樣</h3>
+              <p>
+                抽樣母體是二○二六年十一月二十六日凍結快照中，具備完整英文及繁體中文主要名稱的一千八百種植物。本研究以 Python <code>random.Random(2026)</code> 進行無放回簡單隨機抽樣，抽出<strong>五百筆，種子為 2026，不設額外排除條件</strong>。抽樣程式 <code>build_required_corpus.py</code>、完整五百行 CSV、瀏覽器 JSON 及抽樣資料說明均已保留，以便重現。
+              </p>
+              <p>
+                抽樣步驟本身在 1,800 個候選條目中排除了 <strong>0 筆</strong>：凍結母體中的每一列都已具備非空的英文主要名稱、繁體中文主要名稱、學名及分類群連結，因此在固定種子抽樣前沒有再套用其他篩選。在較早的收集階段，爬蟲要求 2,800 個候選分類群（目標 1,800 筆加 1,000 筆緩衝），並在保留前 1,800 筆完整資料後停止。收集階段會略過缺少必要主要名稱或學名的候選；未使用的緩衝並不算作抽樣排除。
+              </p>
+              <div class="doc-callout">
+                <strong>已完成的人工核對紀錄</strong>
+                <p>
+                  學生已完成<strong>五十一筆</strong>人工核對，並回報<strong>五十一筆中有九個錯誤（17.6%）</strong>。其中二十四筆屬於以 Python <code>random.Random(2027)</code> 抽出的固定種子五十筆核對子集；另外二十七筆是學生在審核工作台隨機滾動及點按時遇到的補充條目。學生把兩部分合併視為已完成的人工隨機瀏覽核對。由於二十七筆補充無法只靠種子重現，本研究把它另列說明，而不宣稱已完整核對原本的固定種子五十筆。
+                </p>
+              </div>
+              <p>
+                九個已報錯誤包括<strong>七次類別修訂</strong>，以及<strong>兩筆由審核員標記的名稱修訂</strong>：C0040 Coralberry 由「大羅傘」改為「硃砂根」，C0282 common water hyacinth 由「布袋蓮」改為「鳳眼藍」。兩項建議修訂已整合至處理後的五百筆語料 CSV（<code>data/processed/corpus_500_en_zh_hant.csv</code>），並同步至網站副本；原名稱保留為別名。
+              </p>
+              <table class="doc-table">
+                <thead>
+                  <tr><th>必要欄位</th><th>五百筆語料中的內容</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>source_text</code></td><td>英文俗名。</td></tr>
+                  <tr><td><code>target_text</code></td><td>繁體中文俗名。</td></tr>
+                  <tr><td><code>source</code></td><td>語料庫名稱、iNaturalist 分類群編號、有連結時的 Wikidata 編號、快照日期（2026-11-26）及分類群網址；另以獨立欄位分列語料庫、ID、日期及網址。</td></tr>
+                  <tr><td><code>category</code></td><td>依網站分類準則判定之名稱對應類別。</td></tr>
+                  <tr><td><code>human_checked</code></td><td>只有親自核對來源後才填 <code>yes</code>。</td></tr>
+                  <tr><td><code>unit</code></td><td><code>term</code>（詞語）；每行是一個連結到一個分類群的英文—中文名稱對。</td></tr>
+                </tbody>
+              </table>
+              <h3>清理與標註</h3>
+              <p>
+                凍結母體已有不重複的分類群編號及完整主要名稱，所以抽樣沒有額外排除。語料建構程式輸出 <code>data/processed/corpus_500_en_zh_hant.csv</code>、<code>site/data/corpus_500.json</code> 及可直接供瀏覽器讀取的 <code>site/corpus.js</code>。除五個必要欄位，資料亦保留學名、別名、來源連結、規則理由、信心程度及 <code>manual_check_sample</code> 標記。審核工作台可修改暫定類別、加入語料備註、標記 <code>human_checked = yes</code>，再匯出更新後的 CSV。固定隨機抽出的五十筆供人工對照原來源核對；只有學生本人可在親自核對後把條目標為已核對。
+              </p>
+              <p>
+                分類準則 1.1 版包含五類。AI 負責草擬最初的定義、判定規則、例子及規則輔助標籤；學生其後在五十一筆審核中實際套用準則，修訂七個類別並標記兩個名稱。在 1.1 版中，學生以自己的文字重寫五類定義。以下完整變更紀錄與分類準則頁相同，並與人工核對紀錄並列，讓分析決定可以追溯。其餘四百四十九筆仍保留 AI 暫定標籤，並在介面中清楚標明。
+              </p>
+              <h3>分類準則變更紀錄</h3>
+              <p>
+                下表完整記錄編碼架構的每次修改及原因，並與人工核對紀錄並列，作為類別曾如何測試和修訂的可靠性證據。
+              </p>
+              <table class="doc-table">
+                <thead><tr><th>日期</th><th>版本</th><th>變更</th><th>原因</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-12-12</td><td>0.1</td><td>建立四類版本：透明描述、重構描述、慣用／不透明、未能確定。</td><td>第一個 AI 協助架構，尚未由學生試編。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.2</td><td>擴充為六類：把比喻／文化命名、音譯／音意合譯分開，並把非對等對齊移至品質控制類（06）；加入判定次序、第二組正面例子、個案表，以及附信心和理由的暫定標籤。</td><td>在凍結語料庫上桌面檢查後，發現比喻／文化動機和借用形式需要獨立類別，而中欄多名稱屬對齊問題而非翻譯策略。這仍只是 AI 協助的桌面修訂，不是學生的獨立試編。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.3</td><td>把舊類別 04（慣用或不透明對應）及 06（非對等或待核對對齊）合併為新類別 05「不清楚或未解決的對應」，並把音譯／音意合譯借用移至類別 04；其餘類別保持不變。</td><td>學生認為既定但不透明的名稱對，與未解決的對齊問題難以可靠區分。合併後能簡化剩餘類，同時保留 01–04 的分析區分。</td></tr>
+                  <tr><td>2026-12-18</td><td>0.4</td><td>依學生要求把五類的英文名稱改為較簡潔的標籤：01 Direct &amp; descriptive；02 Reframed, but still descriptive；03 Figurative or culturally motivated；04 Phonetic (sound-based) or hybrid loan；05 Unclear or unresolved。</td><td>學生希望英文標籤更簡短清楚；類別定義、編號、中文名稱及資料歸類均不變。</td></tr>
+                  <tr><td>2026-12-18</td><td>1.0</td><td>完成五十一筆人工核對後保留全部五類及判定規則，記錄學生七次類別修訂、兩筆名稱標記修正，以及五十一筆中有九個錯誤（17.6%）。</td><td>分類準則已在完整核對集合（二十四筆固定種子條目及二十七筆隨機瀏覽條目）中實際套用；學生保留五類架構，定義其後沒有再修改。</td></tr>
+                  <tr><td>2026-12-18</td><td>1.1</td><td>以學生自己的文字重寫類別 01–05 的定義，並更新相應繁體中文定義。</td><td>學生以自己文字取代 AI 草擬的類別定義，同時保留類別名稱、判定規則、例子及已編碼條目。</td></tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="doc-section" id="analysis-zh">
+              <h2>6. 分析</h2>
+              <p>
+                語料實驗室讓分析可以即時檢查，而非只呈現靜態數字。三張互動圖表與語料資料表共用同一組搜尋狀態：關鍵字、類別、核對狀態或圖形點按都會更新其他檢視，並寫入網址。以下發現描述完成七次人工類別修訂後的完整五百筆樣本。
+              </p>
+              <h3>雙語名稱成分網絡</h3>
+              <p>
+                <strong>圖表問題：</strong>哪些英文與中文名稱成分會在樣本植物詞語中共同出現？
+              </p>
+              <p>
+                此關聯圖把 <code>source_text</code> 中常見的英文詞語，連到同一 <code>target_text</code> 內出現的繁體中文字。圖中略去泛稱植物詞及量詞字（草、花、樹、木、藤、葉、子），並讓使用者調整每種語言的詞語數量與最低連線權重。預設每種語言顯示十二個詞語、最低權重為一，共見二十九條共現連線。最強連線包括 <em>fern–蕨</em>（八個名稱對）、<em>red–紅</em>（五個），以及權重三的 <em>taiwan–山</em>、<em>orchid–紫</em>、<em>fern–毛</em>、<em>yellow–黃</em>。提高權重門檻可突出顏色及植物形態等重複對應。連線表示同一詞對內的共現，並不證明其中一詞就是另一詞的翻譯。
+              </p>
+              <figure class="report-figure report-figure-chart">
+                <img
+                  src="images/report/name-component-network.png"
+                  alt="雙語成分網絡：左側為英文詞語，右側為繁體中文字，中間以加權共現連線連接。"
+                  width="1160"
+                  height="1560"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>圖二。</strong> 預設設定下的雙語名稱成分網絡：十二個英文詞語與十一個有效中文字，以二十九條共現連線連接。
+                </figcaption>
+              </figure>
+              <h3>命名策略矩形樹圖</h3>
+              <p>
+                <strong>圖表問題：</strong>語料如何分佈於分類準則所定的命名策略？
+              </p>
+              <p>
+                每個外層區塊是一個分類準則類別，面積與已篩選條目數成正比；每個類別再分為已人工核對及 AI 暫定兩個子區塊，顯示核實程度的不均。完整語料中，<strong>不清楚或未解決</strong>最大，共三百零七筆（61.4%）；其次為<strong>描述重點轉移</strong>一百一十七筆（23.4%）及<strong>直接描述對應</strong>七十二筆（14.4%）。<strong>比喻或文化聯想對應</strong>有三筆（0.6%），<strong>音譯、音意合譯或借用對應</strong>有一筆（0.2%）。在五十一筆已人工核對條目中，目前三十四筆屬未解決、十二筆屬描述轉移、三筆屬直接描述、兩筆屬比喻文化，並無已核對的音譯借用條目。剩餘類別如此龐大本身就是重要發現：大多數詞對屬於不透明慣例，或單憑現有可見名稱證據仍未足以建立可靠連繫。
+              </p>
+              <figure class="report-figure report-figure-chart">
+                <img
+                  src="images/report/naming-strategy-treemap.png"
+                  alt="矩形樹圖顯示五個命名策略：不清楚及描述轉移佔最大區塊，各類別再分為已核對與 AI 暫定條目。"
+                  width="1160"
+                  height="1560"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>圖三。</strong> 命名策略矩形樹圖，顯示各類別數量及已人工核對與 AI 暫定條目的分佈。
+                </figcaption>
+              </figure>
+              <table class="doc-table">
+                <thead><tr><th>目前類別</th><th>全部條目</th><th>比例</th><th>已人工核對</th></tr></thead>
+                <tbody>
+                  <tr><td>01 直接描述對應</td><td>72</td><td>14.4%</td><td>3</td></tr>
+                  <tr><td>02 描述重點轉移</td><td>117</td><td>23.4%</td><td>12</td></tr>
+                  <tr><td>03 比喻或文化聯想對應</td><td>3</td><td>0.6%</td><td>2</td></tr>
+                  <tr><td>04 音譯、音意合譯或借用對應</td><td>1</td><td>0.2%</td><td>0</td></tr>
+                  <tr><td>05 不清楚或未解決的對應</td><td>307</td><td>61.4%</td><td>34</td></tr>
+                </tbody>
+              </table>
+              <h3>詞語長度散點圖</h3>
+              <p>
+                <strong>圖表問題：</strong>不同命名策略中，英文詞語長度與中文字數有何關係？
+              </p>
+              <p>
+                每點代表一筆條目，按 <code>source_text</code> 的英文詞數及 <code>target_text</code> 的中文字數定位，顏色表示類別，較粗邊框表示已人工核對。全部五百筆平均為二點零五個英文詞、三點六三個中文字；最密集的格是兩個英文詞配三個中文字（一百四十三筆，28.6%）。兩個長度變數的皮爾森相關係數只有 <strong>r = +0.13</strong>，屬微弱正相關；在直接描述（<em>r</em> = −0.01）與描述轉移（<em>r</em> = 0.02）內部接近零，在未解決類別則為 0.13。三個主要策略的平均長度亦相近：直接描述 2.21 詞／4.08 字；描述轉移 2.27／3.74；未解決 1.92／3.49。因此詞語長度不能有效預測命名策略；此圖的主要價值在於展示大量重疊，並協助找出值得檢查的極端條目。
+              </p>
+              <figure class="report-figure report-figure-chart report-figure-wide">
+                <img
+                  src="images/report/term-length-scatterplot.png"
+                  alt="散點圖比較英文詞數與繁體中文字數，按命名策略著色，並以粗邊框標示已人工核對條目。"
+                  width="2356"
+                  height="1552"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <strong>圖四。</strong> 全部五百筆條目的詞語長度散點圖，顯示英文詞數與中文字數只有微弱正相關（r = +0.13）。
+                </figcaption>
+              </figure>
+              <h3>語料資料表</h3>
+              <p>
+                <strong>圖表問題：</strong>哪些已核對詞對支持各分類的解釋？
+              </p>
+              <p>
+                此資料表顯示並匯出所有圖表共用的同一批已篩選語料，支援關鍵字搜尋、類別及核對篩選、核對集合篩選、欄位排序、分頁、逐筆來源及備註，以及 CSV 匯出。點按散點會把搜尋詞寫入此表，點按網絡節點亦然；點按矩形樹圖區塊則寫入其類別與核對狀態。因此每項圖表判斷都能追溯至具體雙語詞對及來源網址。
+              </p>
+            </section>
+
+            <section class="doc-section" id="conclusion-zh">
+              <h2>7. 結論</h2>
+              <p>
+                語料並不支持「英文與繁體中文植物名稱大多是彼此直譯」這種簡單說法。只有 14.4% 被編為直接描述；另有 23.4% 保留描述但轉移重點。最大比例 61.4% 在現有名稱證據下屬不清楚或未解決，顯示俗名經常是不透明慣例或不完全對等的跨語言對應。比喻及音譯策略在此亞洲植物樣本中較少（0.6% 及 0.2%），但因數量極小，只宜視為已觀察個案，不宜當作穩定的總體估計。
+              </p>
+              <p>
+                詞語長度只是微弱訊號：整體英文詞數與中文字數的相關僅為 <em>r</em> = +0.13。人工核對亦提供可靠性檢查：五十一筆中有九個已報錯誤（17.6%），包括七次類別修訂及兩項已整合名稱修訂。其餘四百四十九筆保留 AI 暫定標籤，以及二十七筆不能只靠種子重現的隨機瀏覽補充，限制了結果可概括的範圍。在這些限制下，本研究顯示雙語植物名稱更適合視為受觀察、慣例和分類塑造且有來源紀錄的對應，而非自動的翻譯等值。
+              </p>
+            </section>
+
+            <section class="doc-section" id="reflection-zh">
+              <h2>8. 反思</h2>
+              <p>
+                建構本專案讓我明白，除了查考中文對應名稱，也值得了解英文植物俗名背後的意思。命名的靈感可以來自人、動物、外觀、特徵，甚至民間傳說，這顯示人類命名時可以很有創意、很有趣。我尤其在第五類（不清楚或未解決）看到一些看似荒誕、乍看沒有直接對應的名稱。同時，本專案亦揭示了核心風險：雙語俗名可以指向同一植物，卻未必存在直接翻譯關係，因此我把兩者視為由分類身分支持的命名對應，而非翻譯方向的證據。
+              </p>
+              <p>
+                審核亦揭示「不清楚或未解決」剩餘類別的限制：它能有效收納不透明及對齊問題，但範圍太闊，未來研究需要更細緻的質性編碼。第二項限制是抽樣。原本五百筆語料可由種子重現，但固定種子人工核對子集只有二十四筆完成；另外二十七筆是學生在隨機瀏覽時選出的補充，合併成五十一筆核對卻不能完全由種子重現，因此必須透明記錄。最後，英文詞數和中文字數只是刻意簡單的表面量度，不能捕捉語義透明度。這些限制與研究發現一併報告，避免要求視覺化承擔超出資料所能支持的證據重量。
+              </p>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="doc-footer">
+      <a href="index.html" data-en="Back to the plant explorer" data-zh="返回植物探索頁">Back to the plant explorer</a> · <a href="credits.html" data-en="Credits &amp; acknowledgements" data-zh="鳴謝與授權">Credits &amp; acknowledgements</a>
+    </footer>
+  </body>
+</html>

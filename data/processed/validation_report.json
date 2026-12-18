@@ -1,0 +1,27 @@
+{
+  "rows": 1800,
+  "unique_inat_taxon_ids": 1800,
+  "duplicate_inat_taxon_ids": 0,
+  "unique_scientific_names": 1800,
+  "duplicate_scientific_names": 0,
+  "missing_required_fields": {
+    "english_name": 0,
+    "traditional_chinese_name": 0,
+    "scientific_name": 0,
+    "asia_research_grade_observations": 0,
+    "inat_taxon_id": 0,
+    "inat_taxon_url": 0
+  },
+  "chinese_names_with_han_characters": 1800,
+  "chinese_primary_names_preserved_from_inaturalist_zh_tw": 1800,
+  "rows_with_other_english_names": 531,
+  "rows_with_other_chinese_names": 1038,
+  "rows_with_wikidata_qid": 924,
+  "observation_counts_descending": true,
+  "first_rank_in_source": 1,
+  "last_rank_in_source": 2443,
+  "observation_count_min": 518,
+  "observation_count_max": 33772,
+  "checks_passed": true,
+  "failures": []
+}

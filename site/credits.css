@@ -1,0 +1,74 @@
+.credit-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 19px 0;
+}
+
+.credit-stat-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--leaf-pale) 38%, var(--paper));
+}
+
+.credit-stat-grid strong {
+  color: var(--leaf-deep);
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  line-height: 1.05;
+}
+
+.credit-stat-grid span {
+  color: var(--ink-soft);
+  font-size: 0.65rem;
+  line-height: 1.4;
+}
+
+.credit-download {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 5px;
+  padding: 10px 15px;
+  border: 1px solid var(--leaf);
+  border-radius: 999px;
+  background: var(--leaf-deep);
+  color: var(--paper);
+  font-size: 0.74rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+:root[data-theme="night"] .credit-download {
+  background: var(--leaf);
+  color: #12261d;
+}
+
+.credit-download:hover,
+.credit-download:focus-visible {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 850px) {
+  .credit-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .credit-stat-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .credit-download {
+    color: var(--ink);
+    background: transparent;
+  }
+}

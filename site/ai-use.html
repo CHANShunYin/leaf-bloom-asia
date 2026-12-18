@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AI Use Declaration for the Leaf and Bloom Asia bilingual plant-name corpus."
+    />
+    <title>AI use declaration · Leaf & Bloom Asia</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <script src="project-docs.js?v=20261218-14" defer></script>
+  </head>
+  <body
+    data-title-en="AI use declaration · Leaf & Bloom Asia"
+    data-title-zh="AI 使用聲明 · 葉間亞洲"
+  >
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Leaf and Bloom Asia home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small>雙語植物名稱語料庫</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-en="Explorer" data-zh="植物探索">Explorer</a>
+        <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a href="review.html" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to night garden">☾</button>
+      </div>
+    </header>
+
+    <nav class="project-doc-links" aria-label="Project documents">
+      <span data-en="Project pages" data-zh="專題頁面">Project pages</span>
+      <a href="corpus.html" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+      <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="分類準則">Codebook</a>
+      <a href="ai-use.html" aria-current="page" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</a>
+      <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+    </nav>
+
+    <main class="doc-main">
+      <header class="doc-hero">
+        <div class="doc-hero-copy">
+          <span class="draft-badge" data-en="Completed declaration · 2026-12-18" data-zh="完成聲明 · 2026-12-18">Completed declaration · 2026-12-18</span>
+          <p class="eyebrow" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</p>
+          <h1 data-en="What AI did and what I checked" data-zh="AI 做了甚麼，以及我核實了甚麼">What AI did and what I checked</h1>
+          <p
+            data-en="A concise account of the tools used to build the corpus and site, the work completed by the student, and the limits of the verification."
+            data-zh="簡述建立語料庫及網站所使用的工具、學生親自完成的工作，以及核實範圍的限制。"
+          >A concise account of the tools used to build the corpus and site, the work completed by the student, and the limits of the verification.</p>
+        </div>
+        <div class="doc-hero-note">
+          <span data-en="Updated 2026-12-18" data-zh="更新於 2026-12-18">Updated 2026-12-18</span>
+        </div>
+      </header>
+
+      <div class="doc-layout">
+        <aside class="doc-sidebar" aria-label="AI declaration contents">
+          <strong data-en="Declaration contents" data-zh="聲明目錄">Declaration contents</strong>
+          <a href="#tools" data-href-en="#tools" data-href-zh="#tools-zh" data-en="Tools and models" data-zh="工具與模型">Tools and models</a>
+          <a href="#roles" data-href-en="#roles" data-href-zh="#roles-zh" data-en="Division of work" data-zh="工作分工">Division of work</a>
+          <a href="#prompts" data-href-en="#prompts" data-href-zh="#prompts-zh" data-en="Useful prompts" data-zh="有效提示">Useful prompts</a>
+          <a href="#error" data-href-en="#error" data-href-zh="#error-zh" data-en="AI error" data-zh="AI 錯誤">AI error</a>
+          <a href="#limits" data-href-en="#limits" data-href-zh="#limits-zh" data-en="Limitations" data-zh="限制">Limitations</a>
+        </aside>
+
+        <article class="doc-content">
+          <div data-lang-block="en">
+            <section class="doc-section" id="tools">
+              <h2>Tools and models</h2>
+              <p>
+                I used ChatGPT to help me scrape publicly available plant entries from the
+                internet. I also used OpenAI Codex, a GPT-5-based coding agent, through the Codex
+                desktop environment to help build the corpus pipeline and website. Exact model
+                version numbers were not recorded; the available records name the tools and model
+                family: ChatGPT and OpenAI Codex (GPT-5-based).
+              </p>
+              <p>
+                The workflow also used the iNaturalist API, Wikidata Query Service, MediaWiki and
+                Wikipedia APIs, OpenCC, Python, HTML, CSS, JavaScript, and the local presentation
+                tooling.
+              </p>
+            </section>
+
+            <section class="doc-section" id="roles">
+              <h2>Division of work</h2>
+              <h3>AI assistance</h3>
+              <ul>
+                <li>Helped scrape publicly available plant names, photographs, aliases, and source links from the internet.</li>
+                <li>Cleaned names, converted Simplified Chinese material to Traditional Chinese where appropriate, and removed duplicate taxa.</li>
+                <li>Built the interactive website, map, filters, plant quiz, journal, review workspace, corpus lab, three linked corpus visualisations, shared URL state, CSV export, and presentation draft.</li>
+                <li>Built the reproducible 500-entry random sample, added the required corpus fields and exports, and proposed rule-assisted category labels with visible confidence and rationale.</li>
+                <li>Drafted and revised the five-category codebook, worked examples, change log, explanatory report text, and corpus controls in the Review Desk.</li>
+                <li>Imported the student's 51-entry review export and applied the English / Traditional Chinese interface switching across the existing pages and dynamic controls.</li>
+              </ul>
+              <h3>My responsibility</h3>
+              <ul>
+                <li>Choose the final topic and confirm that it can be presented as a translation or linguistics project.</li>
+                <li>Set the goal of including interactive features and visualisation methods for fun browsing and learning.</li>
+                <li>Confirm the five-category codebook as the scheme used in the review.</li>
+                <li>Personally review 51 corpus entries against the linked sources: 24 from the fixed-seed audit subset and 27 additional entries encountered during randomised scrolling and clicking.</li>
+                <li>Revise 7 provisional categories, flag 2 names and integrate both suggested name corrections into the processed CSV, mark checked entries <code>human_checked = yes</code>, and report 9 errors out of 51 (17.6%).</li>
+                <li>Verify the final report, visualisation numbers, image permissions, and submitted GitHub repository and Pages URLs.</li>
+              </ul>
+            </section>
+
+            <section class="doc-section" id="prompts">
+              <h2>Useful prompts</h2>
+              <div class="doc-callout">
+                <strong>Prompt 1</strong>
+                <p>
+                  “can you scrape the internet and find me around 1500-2000 entries of plants
+                  common in asia? the language pair is english-traditional chinese, but also give
+                  other similar chinese or english names if available. i'd like a side column with
+                  the latin names too, but it's not the most important point in my project.”
+                </p>
+              </div>
+              <div class="doc-callout">
+                <strong>Prompt 2</strong>
+                <p>
+                  “can you make a interactive and floral-y website with the corpus? the purpose is
+                  to introduce these species and give non-specialists an easy website to learn
+                  about plants in asia.<br /><br />if possible, please provide the photos and short
+                  description of specific plant along with the names when searched, like give them
+                  all photos and an easy identifying clue or description.<br /><br />I want some
+                  super fun visualisation methods, thanks &lt;3”
+                </p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="error">
+              <h2>One thing AI got wrong</h2>
+              <p>
+                I found that the Chinese names displayed in the plant entry title may not always
+                match the first name in the description. Because my entries were scraped from the
+                Internet, different names can exist for the same plant, varying from region to
+                region. Also, the descriptions may contain both Traditional and Simplified Chinese
+                characters because the entries come from different corners of the Internet, mostly
+                from people who speak and write in Mandarin. AI can improve consistency with
+                glossaries and human effort.
+              </p>
+              <p>
+                One example: during Chinese text normalisation, the automatic converter changed the
+                character “咸” in the plant name “大花咸豐草” into “鹹”, which is incorrect.
+              </p>
+              <p>
+                I also double-checked the Chinese names of 50 entries, and most were correct, except
+                two that were less aligned or had fuzzy or unclear matches:
+                <strong>C0040 Coralberry</strong> (I changed 大羅傘 to 硃砂根) and
+                <strong>C0282 common water hyacinth</strong> (I changed 布袋蓮 to 鳳眼藍). I counted
+                both among the AI errors, making nine reported errors in total (seven category
+                revisions plus these two name corrections). Both suggested changes are integrated
+                within the processed CSV, <code>data/processed/corpus_500_en_zh_hant.csv</code>, and
+                propagated to the website copies.
+              </p>
+            </section>
+
+            <section class="doc-section" id="limits">
+              <h2>Limitations</h2>
+              <p>
+                I am not a botanical specialist, and my 50 sampled reviews reflect my own subjective
+                opinion. There may be a history or story behind some Chinese names that I do not
+                know the references to, so there is room for error in categorising the translation
+                types.
+              </p>
+              <p>
+                From the 51 entries I checked, I can only say for certain that the plants I added to
+                category 3 (Figurative or culturally motivated) are correct.
+              </p>
+              <p>
+                Other translators may disagree with the translation categories of some plants here,
+                and that is okay. This website is for reference, and I hope it helps laypeople learn
+                about and identify a particular bloom.
+              </p>
+              <p>
+                The manual check combines two selection routes: the 24 fixed-seed entries are
+                reproducible from seed 2027, while the 27 additional entries chosen during
+                randomised browsing are not independently reproducible from a seed. This distinction
+                is recorded in the corpus metadata and report. The other 449 entries remain
+                AI-provisional rather than human-validated.
+              </p>
+            </section>
+          </div>
+
+          <div data-lang-block="zh" hidden>
+            <section class="doc-section" id="tools-zh">
+              <h2>工具與模型</h2>
+              <p>
+                我請 ChatGPT 協助爬取互聯網上公開的植物條目。我亦透過 Codex 桌面環境使用 OpenAI Codex，一個以 GPT-5 為基礎的程式協作代理，協助建構語料流程及網站。專案紀錄沒有記下確切的模型版本編號；現有資料只記錄工具及模型系列名稱：ChatGPT 與 OpenAI Codex（以 GPT-5 為基礎）。
+              </p>
+              <p>
+                工作流程另使用 iNaturalist API、Wikidata Query Service、MediaWiki 與 Wikipedia API、OpenCC、Python、HTML、CSS、JavaScript 及本機簡報工具。
+              </p>
+            </section>
+
+            <section class="doc-section" id="roles-zh">
+              <h2>工作分工</h2>
+              <h3>AI 協助</h3>
+              <ul>
+                <li>協助從互聯網爬取公開植物名稱、照片、別名與來源連結。</li>
+                <li>清理名稱、按需要將簡體中文資料轉為繁體中文，並移除重複分類群。</li>
+                <li>建立互動網站、地圖、篩選器、植物問答、野外紀錄、審核介面、語料實驗室、三張連動語料視覺化、共用網址狀態、CSV 匯出及簡報草稿。</li>
+                <li>建立可重現的五百筆隨機樣本，加入必要語料欄位及匯出功能，並提出附信心程度和理由的規則輔助暫定類別。</li>
+                <li>草擬及修訂五類分類準則、個案例子、變更紀錄、報告說明，以及審核工作台內的語料標註控制項。</li>
+                <li>匯入學生的五十一筆審核匯出資料，並在現有頁面及動態控制項套用英文／繁體中文介面切換。</li>
+              </ul>
+              <h3>我的責任</h3>
+              <ul>
+                <li>選定最終題目，並確認能以翻譯或語言學專題形式呈現。</li>
+                <li>訂立加入互動功能及視覺化方法、讓瀏覽和學習更有趣的目標。</li>
+                <li>確認以五類分類準則作為核對時採用的方案。</li>
+                <li>親自對照來源審核五十一筆語料：二十四筆來自固定種子核對子集，二十七筆是在隨機滾動及點按時遇到的補充條目。</li>
+                <li>修訂七個暫定類別、標記兩個名稱並把兩項建議修訂整合至處理後 CSV、把已核對條目標為 <code>human_checked = yes</code>，並回報五十一筆中有九個錯誤（17.6%）。</li>
+                <li>核實最終報告、圖表數字、圖片授權，以及提交的 GitHub 儲存庫及 Pages 網址。</li>
+              </ul>
+            </section>
+
+            <section class="doc-section" id="prompts-zh">
+              <h2>有效提示</h2>
+              <div class="doc-callout">
+                <strong>提示一</strong>
+                <p>
+                  「你可以爬取互聯網，幫我找大約 1500–2000 個亞洲常見植物條目嗎？語言對是英文—繁體中文，但如有其他相近的中文或英文名稱也請一併提供。我亦想要一欄列出拉丁學名，不過那不是我專案最重要的一點。」
+                </p>
+              </div>
+              <div class="doc-callout">
+                <strong>提示二</strong>
+                <p>
+                  「你可以用這個語料庫做一個互動、帶花卉美感風格的網站嗎？目的是介紹這些物種，令非專業人士也能輕鬆學習亞洲植物。<br /><br />如果可以，請在搜尋特定植物時提供照片和簡短描述，例如為植物提供照片和簡易辨認線索或描述。<br /><br />我想要一些超級有趣的視覺化方法，謝謝 &lt;3」
+                </p>
+              </div>
+            </section>
+
+            <section class="doc-section" id="error-zh">
+              <h2>AI 的一項錯誤</h2>
+              <p>
+                我發現植物條目標題所顯示的中文名稱，未必總是與描述中的第一個名稱一致。由於條目從互聯網爬取，同一植物可以有多個因地區而異的名稱。描述亦可能同時包含繁體及簡體中文字，因為它們來自互聯網不同角落，多數由使用普通話的人書寫。AI 可以透過詞彙表及人手努力改善一致性。
+              </p>
+              <p>
+                一個例子：中文文字正規化期間，自動轉換工具把植物名稱「大花咸豐草」中的「咸」改成「鹹」，並不正確。
+              </p>
+              <p>
+                我亦再次核對了五十筆條目的中文名稱；大部分正確，只有兩筆對應較弱或匹配模糊／不清楚：<strong>C0040 Coralberry</strong>（我把「大羅傘」改為「硃砂根」）及 <strong>C0282 common water hyacinth</strong>（我把「布袋蓮」改為「鳳眼藍」）。我把它們兩者都計入 AI 錯誤，合共九個已報錯誤（七次類別修訂加這兩項名稱修正）。兩項建議修訂已整合至處理後 CSV，即 <code>data/processed/corpus_500_en_zh_hant.csv</code>，並同步至網站副本。
+              </p>
+            </section>
+
+            <section class="doc-section" id="limits-zh">
+              <h2>限制</h2>
+              <p>
+                我不是植物學專家，我的五十筆抽樣審核只是我個人的主觀意見。某些中文名稱背後可能有歷史或故事，但我不知道相關典故，因此把翻譯類型分類時可能有錯誤。
+              </p>
+              <p>
+                在我核對的五十一筆中，我只能肯定地說，我加入第三類（比喻或文化聯想對應）的植物是正確的。
+              </p>
+              <p>
+                其他翻譯者可能不同意這裡某些植物的翻譯類別，這沒有問題。本網站僅供參考，我希望它能協助非專業人士認識及辨識某種花卉。
+              </p>
+              <p>
+                人工核對合併兩種選取方式：二十四筆固定種子條目可由種子 2027 重現；另外二十七筆是隨機瀏覽時選出的補充，不能單靠種子獨立重現。此區別已記錄於語料中繼資料及報告。其餘四百四十九筆仍屬 AI 暫定標籤，而非已由人工核實。
+              </p>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="doc-footer">
+      <a href="index.html" data-en="Back to the plant explorer" data-zh="返回植物探索頁">Back to the plant explorer</a> · <a href="credits.html" data-en="Credits &amp; acknowledgements" data-zh="鳴謝與授權">Credits &amp; acknowledgements</a>
+    </footer>
+  </body>
+</html>

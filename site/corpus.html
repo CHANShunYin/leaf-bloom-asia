@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore and visualise the 500-entry English–Traditional Chinese plant-name corpus with linked filters, charts, sortable records, and CSV export."
+    />
+    <title>Corpus lab · Leaf &amp; Bloom Asia</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261218-14" />
+    <link rel="stylesheet" href="project-docs.css?v=20261218-14" />
+    <link rel="stylesheet" href="corpus-explorer.css?v=20261218-14" />
+    <script src="project-docs.js?v=20261218-14" defer></script>
+    <script src="corpus.js?v=20261218-14" defer></script>
+    <script src="corpus-explorer.js?v=20261218-14" defer></script>
+  </head>
+  <body
+    class="corpus-page"
+    data-title-en="Corpus lab · Leaf &amp; Bloom Asia"
+    data-title-zh="語料實驗室 · 葉間亞洲"
+  >
+    <div class="page-grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="Leaf and Bloom Asia home"
+        data-aria-en="Leaf and Bloom Asia home"
+        data-aria-zh="葉間亞洲首頁"
+      >
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+        <span>
+          <strong>Leaf &amp; Bloom Asia</strong>
+          <small data-en="Bilingual corpus lab" data-zh="雙語語料實驗室">Bilingual corpus lab</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-zh="主要導覽">
+        <a href="index.html" data-en="Field guide" data-zh="植物圖鑑">Field guide</a>
+        <a href="corpus.html" aria-current="page" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+        <a href="review.html" data-en="Review desk" data-zh="審核工作台">Review desk</a>
+      </nav>
+      <div class="doc-header-actions">
+        <button class="language-switch" type="button" data-language-switch>
+          <span data-language-status>EN</span>
+          <span aria-hidden="true">/</span>
+          <span data-language-label>Traditional Chinese</span>
+        </button>
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to night garden">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="project-doc-links" aria-label="Project documents" data-aria-en="Project documents" data-aria-zh="專題文件">
+      <span data-en="Project pages" data-zh="專題頁面">Project pages</span>
+      <a href="corpus.html" aria-current="page" data-en="Corpus lab" data-zh="語料實驗室">Corpus lab</a>
+      <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+      <a href="codebook.html" data-en="Codebook" data-zh="分類準則">Codebook</a>
+      <a href="ai-use.html" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</a>
+      <a href="credits.html" data-en="Credits" data-zh="鳴謝與授權">Credits</a>
+    </nav>
+
+    <main class="corpus-main">
+      <header class="corpus-hero">
+        <div class="corpus-hero-copy">
+          <p class="eyebrow" data-en="Research corpus · 500 sampled name pairs" data-zh="研究語料 · 500 組抽樣名稱對">Research corpus · 500 sampled name pairs</p>
+          <h1 data-en="Explore how plant names travel." data-zh="探索植物名稱如何旅行。">Explore how plant names travel.</h1>
+          <p
+            class="corpus-lede"
+            data-en="Search, filter, and compare the research corpus behind Leaf &amp; Bloom Asia. Every chart, table row, and download follows the same search state—and every click leaves a trail in the URL."
+            data-zh="搜尋、篩選並比較「葉間亞洲」背後的研究語料。每張圖表、每行資料及下載結果都跟隨同一組搜尋條件，每次點按亦會保留在網址中。"
+          >Search, filter, and compare the research corpus behind Leaf &amp; Bloom Asia. Every chart, table row, and download follows the same search state—and every click leaves a trail in the URL.</p>
+          <div class="corpus-hero-stats" aria-label="Corpus summary" data-aria-en="Corpus summary" data-aria-zh="語料摘要">
+            <div><strong id="hero-count-entries">500</strong><span data-en="sampled entries" data-zh="抽樣條目">sampled entries</span></div>
+            <div><strong id="hero-count-checked">51</strong><span data-en="human-checked" data-zh="已人工核對">human-checked</span></div>
+            <div><strong id="hero-count-errors">9</strong><span data-en="reported errors" data-zh="已報錯誤">reported errors</span></div>
+            <div><strong>3</strong><span data-en="linked charts" data-zh="連動圖表">linked charts</span></div>
+          </div>
+        </div>
+        <div class="corpus-hero-art" aria-hidden="true">
+          <svg viewBox="0 0 360 300" role="img" aria-label="Botanical illustration of overlapping leaves and a flower" data-aria-en="Botanical illustration of overlapping leaves and a flower" data-aria-zh="重疊葉片與花朵的植物插畫">
+            <path class="hero-stem" d="M178 274 C176 211 192 146 196 45" />
+            <path class="hero-leaf leaf-a" d="M184 212 C117 203 73 154 62 92 C127 105 176 136 184 212 Z" />
+            <path class="hero-leaf leaf-b" d="M185 175 C244 164 292 120 303 64 C239 78 193 107 185 175 Z" />
+            <path class="hero-leaf leaf-c" d="M181 243 C129 240 86 215 62 180 C115 178 159 199 181 243 Z" />
+            <g class="hero-flower">
+              <ellipse cx="196" cy="58" rx="25" ry="51" />
+              <ellipse cx="196" cy="58" rx="25" ry="51" transform="rotate(72 196 76)" />
+              <ellipse cx="196" cy="58" rx="25" ry="51" transform="rotate(144 196 76)" />
+              <ellipse cx="196" cy="58" rx="25" ry="51" transform="rotate(216 196 76)" />
+              <ellipse cx="196" cy="58" rx="25" ry="51" transform="rotate(288 196 76)" />
+              <circle cx="196" cy="76" r="24" />
+            </g>
+            <circle class="hero-spore s1" cx="78" cy="55" r="5" />
+            <circle class="hero-spore s2" cx="314" cy="42" r="4" />
+            <circle class="hero-spore s3" cx="292" cy="231" r="6" />
+          </svg>
+        </div>
+      </header>
+
+      <section class="corpus-controls" id="corpus-controls" aria-labelledby="corpus-controls-title">
+        <div class="controls-heading">
+          <div>
+            <p class="eyebrow" data-en="Shared controls" data-zh="共用控制項">Shared controls</p>
+            <h2 id="corpus-controls-title" data-en="One filter state for everything" data-zh="所有內容共用一組篩選條件">One filter state for everything</h2>
+          </div>
+          <p data-en="Search sets, filters, and chart clicks stay in the address bar so you can bookmark or share an exact view." data-zh="搜尋字詞、篩選條件和圖表點按均會保留在網址列，方便加入書籤或分享完全相同的檢視。">Search sets, filters, and chart clicks stay in the address bar so you can bookmark or share an exact view.</p>
+        </div>
+        <div class="corpus-toolbar">
+          <form class="corpus-search" id="corpus-search-form" role="search">
+            <span class="corpus-search-icon" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="corpus-query" data-en="Search corpus entries" data-zh="搜尋語料條目">Search corpus entries</label>
+            <input
+              id="corpus-query"
+              type="search"
+              autocomplete="off"
+              placeholder="Search names, aliases, IDs, category…"
+              data-placeholder-en="Search names, aliases, IDs, category…"
+              data-placeholder-zh="搜尋名稱、別名、編號、類別…"
+            />
+            <button id="corpus-clear-search" class="corpus-clear" type="button" aria-label="Clear search" data-aria-en="Clear search" data-aria-zh="清除搜尋" hidden>×</button>
+          </form>
+          <button class="corpus-button corpus-button-primary" id="corpus-export" type="button">
+            <span aria-hidden="true">↓</span>
+            <span data-en="Export filtered CSV" data-zh="匯出篩選結果 CSV">Export filtered CSV</span>
+          </button>
+        </div>
+        <div class="corpus-filter-grid">
+          <label>
+            <span data-en="Naming category" data-zh="命名類別">Naming category</span>
+            <select id="filter-category">
+              <option value="all" data-en="All five categories" data-zh="全部五類">All five categories</option>
+              <option value="direct_description" data-en="01 · Direct &amp; descriptive" data-zh="01 · 直接描述對應">01 · Direct &amp; descriptive</option>
+              <option value="reframed_description" data-en="02 · Reframed, but still descriptive" data-zh="02 · 描述重點轉移">02 · Reframed, but still descriptive</option>
+              <option value="figurative_cultural" data-en="03 · Figurative or culturally motivated" data-zh="03 · 比喻或文化聯想對應">03 · Figurative or culturally motivated</option>
+              <option value="phonetic_loan" data-en="04 · Phonetic (sound-based) or hybrid loan" data-zh="04 · 音譯、音意合譯或借用對應">04 · Phonetic (sound-based) or hybrid loan</option>
+              <option value="unclear_unresolved" data-en="05 · Unclear or unresolved" data-zh="05 · 不清楚或未解決的對應">05 · Unclear or unresolved</option>
+            </select>
+          </label>
+          <label>
+            <span data-en="Human checked" data-zh="人工核對">Human checked</span>
+            <select id="filter-checked">
+              <option value="all" data-en="Checked and unchecked" data-zh="已核對及未核對">Checked and unchecked</option>
+              <option value="yes" data-en="✓ Human-checked (51)" data-zh="✓ 已人工核對（51）">✓ Human-checked (51)</option>
+              <option value="no" data-en="× Not yet checked (449)" data-zh="× 尚未核對（449）">× Not yet checked (449)</option>
+            </select>
+          </label>
+          <label>
+            <span data-en="Review set or finding" data-zh="核對集合或發現">Review set or finding</span>
+            <select id="filter-review">
+              <option value="all" data-en="All entries" data-zh="全部條目">All entries</option>
+              <option value="checked" data-en="Completed 51-entry check" data-zh="已完成的 51 筆核對">Completed 51-entry check</option>
+              <option value="fixed50" data-en="Fixed-seed audit subset (50)" data-zh="固定種子核對子集（50）">Fixed-seed audit subset (50)</option>
+              <option value="browsing" data-en="Random-browsing checks (27)" data-zh="隨機瀏覽核對（27）">Random-browsing checks (27)</option>
+              <option value="revised" data-en="Revised from AI category (7)" data-zh="曾修訂 AI 類別（7）">Revised from AI category (7)</option>
+              <option value="flagged" data-en="Reviewer name corrections (2, integrated)" data-zh="審核員名稱修訂（2 筆已整合）">Reviewer name corrections (2, integrated)</option>
+            </select>
+          </label>
+          <button class="corpus-button corpus-button-ghost" id="corpus-reset" type="button" data-en="Reset all filters" data-zh="重設全部篩選">Reset all filters</button>
+        </div>
+        <div class="corpus-results-row">
+          <p id="corpus-results-summary" aria-live="polite">Showing 500 of 500 entries</p>
+          <div class="active-filter-chips" id="active-filter-chips" aria-label="Active filters" data-aria-en="Active filters" data-aria-zh="目前篩選"></div>
+        </div>
+      </section>
+
+      <section class="corpus-section" id="visualizations" aria-labelledby="visualizations-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow" data-en="Three linked views" data-zh="三個連動檢視">Three linked views</p>
+            <h2 id="visualizations-title" data-en="See structure, sound, and shape" data-zh="看見結構、聲音與形態">See structure, sound, and shape</h2>
+          </div>
+          <p data-en="The charts show different facets of the same filtered corpus: how categories divide, which English and Chinese components recur together, and how term length relates across languages." data-zh="圖表從不同角度呈現同一組已篩選語料：類別如何分佈、哪些英文及中文成分重複共現，以及跨語言詞語長度有何關係。">The charts show different facets of the same filtered corpus: how categories divide, which English and Chinese components recur together, and how term length relates across languages.</p>
+        </div>
+
+        <div class="corpus-viz-grid">
+          <article class="viz-card scatter-card" id="scatter-panel">
+            <header class="viz-card-header">
+              <div>
+                <p class="mini-label" data-en="Distributional view · 01" data-zh="分佈檢視 · 01">Distributional view · 01</p>
+                <h3 data-en="Term-Length Scatterplot" data-zh="詞語長度散點圖">Term-Length Scatterplot</h3>
+              </div>
+              <p class="viz-caption" data-en="How does English word count relate to Traditional Chinese character count for each naming strategy?" data-zh="每種命名策略中，英文詞數與繁體中文字數有何關係？">
+                How does English word count relate to Traditional Chinese character count for each naming strategy?
+              </p>
+            </header>
+            <div class="chart-kpis" id="scatter-stats" aria-live="polite"></div>
+            <div class="scatter-wrap" id="scatter-wrap">
+              <svg id="length-scatter" class="scatter-svg" viewBox="0 0 1000 480" role="img" aria-labelledby="scatter-svg-title scatter-svg-desc">
+                <title id="scatter-svg-title">Term-Length Scatterplot</title>
+                <desc id="scatter-svg-desc" data-en="Scatterplot of English word count against Traditional Chinese character count." data-zh="比較英文詞數與繁體中文字數的散點圖。">Scatterplot of English word count against Traditional Chinese character count.</desc>
+              </svg>
+              <div class="chart-tooltip" id="scatter-tooltip" role="status" hidden></div>
+            </div>
+            <div class="chart-legend" id="scatter-legend" aria-label="Scatterplot category legend" data-aria-en="Scatterplot category legend" data-aria-zh="散點圖類別圖例"></div>
+            <p class="viz-note" data-en="Each dot is one entry; dots are gently jittered so overlaps remain visible. Bold outlines mark human-checked entries. Click a dot to search for that exact pair, or click a legend label to filter its category." data-zh="每點代表一筆資料；點位加入輕微抖動以顯示重疊。粗邊框代表已人工核對條目。點按一點可搜尋該詞對，點按圖例則可篩選該類別。">Each dot is one entry; dots are gently jittered so overlaps remain visible. Bold outlines mark human-checked entries. Click a dot to search for that exact pair, or click a legend label to filter its category.</p>
+          </article>
+
+          <article class="viz-card treemap-card" id="treemap-panel">
+            <header class="viz-card-header">
+              <div>
+                <p class="mini-label" data-en="Hierarchical view · 02" data-zh="階層檢視 · 02">Hierarchical view · 02</p>
+                <h3 data-en="Naming-Strategy Treemap" data-zh="命名策略矩形樹圖">Naming-Strategy Treemap</h3>
+              </div>
+              <p class="viz-caption" data-en="How is the filtered corpus distributed across naming strategies and human-checking status?" data-zh="已篩選語料如何分佈於不同命名策略及人工核對狀態？">
+                How is the filtered corpus distributed across naming strategies and human-checking status?
+              </p>
+            </header>
+            <div class="treemap-status" id="treemap-status" aria-live="polite"></div>
+            <div class="strategy-treemap" id="strategy-treemap" role="group" aria-label="Treemap of naming strategies" data-aria-en="Treemap of naming strategies" data-aria-zh="命名策略矩形樹圖"></div>
+            <div class="treemap-key">
+              <span><i class="key-swatch is-checked"></i><span data-en="Human-checked" data-zh="已人工核對">Human-checked</span></span>
+              <span><i class="key-swatch is-unchecked"></i><span data-en="AI provisional" data-zh="AI 暫定">AI provisional</span></span>
+            </div>
+            <p class="viz-note" data-en="Area is proportional to entry count. Click a category header to filter that strategy, or a shaded block to filter both its strategy and checking status." data-zh="面積與條目數量成正比。點按類別標題可篩選該策略，點按深淺子區塊則同時篩選該策略與核對狀態。">Area is proportional to entry count. Click a category header to filter that strategy, or a shaded block to filter both its strategy and checking status.</p>
+          </article>
+
+          <article class="viz-card network-card" id="network-panel">
+            <header class="viz-card-header">
+              <div>
+                <p class="mini-label" data-en="Relational view · 03" data-zh="關聯檢視 · 03">Relational view · 03</p>
+                <h3 data-en="Bilingual Name-Component Network" data-zh="雙語名稱成分網絡">Bilingual Name-Component Network</h3>
+              </div>
+              <p class="viz-caption" data-en="Which recurring English words and Traditional Chinese characters appear together in the filtered plant-name pairs?" data-zh="已篩選的植物名稱對中，哪些常見英文詞語與繁體中文字共同出現？">
+                Which recurring English words and Traditional Chinese characters appear together in the filtered plant-name pairs?
+              </p>
+            </header>
+            <div class="network-controls">
+              <label>
+                <span data-en="Top terms per language" data-zh="每種語言顯示詞語數">Top terms per language</span>
+                <input id="network-topn" type="range" min="6" max="24" value="12" step="1" />
+                <output id="network-topn-output" for="network-topn">12</output>
+              </label>
+              <label>
+                <span data-en="Minimum link weight" data-zh="最低連線權重">Minimum link weight</span>
+                <input id="network-weight" type="range" min="1" max="8" value="1" step="1" />
+                <output id="network-weight-output" for="network-weight">1</output>
+              </label>
+            </div>
+            <div class="network-status" id="network-status" aria-live="polite"></div>
+            <div class="network-wrap" id="network-wrap">
+              <svg id="name-network" class="network-svg" viewBox="0 0 1000 600" role="img" aria-labelledby="network-svg-title network-svg-desc">
+                <title id="network-svg-title">Bilingual Name-Component Network</title>
+                <desc id="network-svg-desc" data-en="Network connecting frequent English name components to co-occurring Traditional Chinese characters." data-zh="連結常見英文名稱成分與共同出現的繁體中文字的網絡。">Network connecting frequent English name components to co-occurring Traditional Chinese characters.</desc>
+              </svg>
+            </div>
+            <div class="network-key">
+              <span><i class="network-key-dot en"></i><span data-en="English words" data-zh="英文詞語">English words</span></span>
+              <span><i class="network-key-dot zh"></i><span data-en="Chinese characters" data-zh="中文字">Chinese characters</span></span>
+              <span><i class="network-key-line"></i><span data-en="Co-occurrence weight" data-zh="共現權重">Co-occurrence weight</span></span>
+            </div>
+            <p class="viz-note" data-en="Edges show co-occurrence inside the same name pair, not direct word-to-word translation. Generic plant words and classifier characters (草、花、樹、木、藤、葉、子) are omitted. Click a node to search its component." data-zh="連線表示同一詞對內的共現，並不代表詞與詞直接互譯。圖中略去泛稱植物詞及量詞字（草、花、樹、木、藤、葉、子）。點按節點即可搜尋該成分。">Edges show co-occurrence inside the same name pair, not direct word-to-word translation. Generic plant words and classifier characters (草、花、樹、木、藤、葉、子) are omitted. Click a node to search its component.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="corpus-section corpus-explorer-section" id="corpus-explorer" aria-labelledby="corpus-explorer-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow" data-en="Corpus explorer" data-zh="語料探索器">Corpus explorer</p>
+            <h2 id="corpus-explorer-title" data-en="Inspect every entry" data-zh="檢視每一筆條目">Inspect every entry</h2>
+          </div>
+          <p data-en="This is the searchable research table for the sampled corpus—not a general web search engine. Sort any column, inspect provenance and review notes, and export exactly the rows currently in view." data-zh="這是抽樣語料的可搜尋研究資料表，並非一般網頁搜尋引擎。你可排序任何欄位、查看來源及審核備註，並匯出目前畫面上的列。">This is the searchable research table for the sampled corpus—not a general web search engine. Sort any column, inspect provenance and review notes, and export exactly the rows currently in view.</p>
+        </div>
+        <div class="table-toolbar">
+          <p id="corpus-page-summary" aria-live="polite"></p>
+          <div class="table-toolbar-right">
+            <label class="rows-control">
+              <span data-en="Rows per page" data-zh="每頁列數">Rows per page</span>
+              <select id="corpus-page-size">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+              </select>
+            </label>
+            <button class="corpus-button corpus-button-ghost compact" id="corpus-export-bottom" type="button">
+              <span data-en="Export CSV" data-zh="匯出 CSV">Export CSV</span>
+            </button>
+          </div>
+        </div>
+        <div class="corpus-table-wrap">
+          <table class="corpus-table" id="corpus-table">
+            <caption class="sr-only" data-en="Filtered 500-entry bilingual plant-name corpus" data-zh="已篩選的 500 筆雙語植物名稱語料">Filtered 500-entry bilingual plant-name corpus</caption>
+            <thead id="corpus-thead"></thead>
+            <tbody id="corpus-tbody"></tbody>
+          </table>
+        </div>
+        <div class="corpus-empty" id="corpus-empty" hidden>
+          <span aria-hidden="true">❀</span>
+          <h3 data-en="No corpus entries match" data-zh="沒有符合的語料條目">No corpus entries match</h3>
+          <p data-en="Try a shorter search phrase or clear one of the filters." data-zh="請嘗試較短的搜尋字詞，或清除其中一項篩選。">Try a shorter search phrase or clear one of the filters.</p>
+          <button class="corpus-button corpus-button-primary" id="corpus-empty-reset" type="button" data-en="Show all 500 entries" data-zh="顯示全部 500 筆條目">Show all 500 entries</button>
+        </div>
+        <nav class="corpus-pagination" aria-label="Corpus table pages" data-aria-en="Corpus table pages" data-aria-zh="語料表頁碼">
+          <button class="corpus-button corpus-button-ghost compact" id="corpus-prev" type="button" data-en="← Previous" data-zh="← 上一頁">← Previous</button>
+          <span id="corpus-page-label" aria-live="polite">Page 1 of 10</span>
+          <button class="corpus-button corpus-button-ghost compact" id="corpus-next" type="button" data-en="Next →" data-zh="下一頁 →">Next →</button>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="site-footer corpus-footer">
+      <p data-en="Built from a fixed-seed 500-entry sample of a frozen 1,800-entry plant-name frame." data-zh="建基於凍結的 1,800 筆植物名稱母體，以固定種子抽出的 500 筆樣本。">Built from a fixed-seed 500-entry sample of a frozen 1,800-entry plant-name frame.</p>
+      <p><a href="report.html" data-en="Read the learning report →" data-zh="閱讀學習報告 →">Read the learning report →</a> · <a href="credits.html" data-en="Credits &amp; acknowledgements →" data-zh="鳴謝與授權 →">Credits &amp; acknowledgements →</a> <span aria-hidden="true">✿</span> Leaf &amp; Bloom Asia</p>
+    </footer>
+
+    <dialog class="corpus-entry-dialog" id="entry-dialog" aria-labelledby="entry-dialog-title">
+      <button class="corpus-dialog-close" id="entry-dialog-close" type="button" aria-label="Close entry details" data-aria-en="Close entry details" data-aria-zh="關閉條目詳情">×</button>
+      <div id="entry-dialog-content"></div>
+    </dialog>
+    <div class="corpus-toast" id="corpus-toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

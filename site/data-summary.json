@@ -1,0 +1,28 @@
+{
+  "plants": 1800,
+  "photos": 1797,
+  "descriptions": 1441,
+  "source_clues": 12,
+  "chinese_aliases": 1039,
+  "english_aliases": 531,
+  "with_country_evidence": 1301,
+  "with_family": 1800,
+  "with_gallery_photos": 1778,
+  "photo_records": 10059,
+  "all_rights_reserved_photos_retained": 0,
+  "with_inferred_traits": 1459,
+  "status_counts": {
+    "native": 1096,
+    "unknown": 552,
+    "introduced": 118,
+    "endemic": 34
+  },
+  "top_plant": "White beggarticks",
+  "top_observations": 33772,
+  "corpus_sample_entries": 500,
+  "corpus_entries_human_checked": 51,
+  "corpus_manual_check_complete": true,
+  "corpus_review_errors_found": 9,
+  "all_rights_reserved_photos_removed": 2581,
+  "reusable_photo_records": 10059
+}

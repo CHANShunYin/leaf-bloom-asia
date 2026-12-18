@@ -1,0 +1,13 @@
+import { chromium } from "playwright";
+console.log("launching");
+const browser = await chromium.launch({ headless: true, executablePath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", args: ["--no-sandbox", "--disable-dev-shm-usage"] });
+console.log("launched");
+const page = await browser.newPage();
+console.log("page");
+page.on("console", (m) => console.log("console", m.type(), m.text()));
+page.on("pageerror", (e) => console.log("pageerror", e.message));
+const t = Date.now();
+await page.goto("http://127.0.0.1:8765/index.html", { timeout: 120000, waitUntil: "domcontentloaded" });
+console.log("loaded", Date.now() - t);
+console.log(await page.textContent("h1"));
+await browser.close();

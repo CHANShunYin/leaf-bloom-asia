@@ -1,0 +1,19 @@
+# Dependencies and build tools
+node_modules/
+.vendor/
+presentation/node_modules/
+
+# Large or reproducible API cache
+data/raw/
+presentation/.build/
+
+# Test screenshots and validation output
+review/
+*.inspect.ndjson
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
