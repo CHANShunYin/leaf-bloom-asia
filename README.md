@@ -76,8 +76,3 @@ Photographs without a verified reusable licence were removed. Individual photogr
 `site/data/photo-credits.csv`
 
 See the [Credits page](https://chanshunyin.github.io/leaf-bloom-asia/credits.html) for the full reuse policy and acknowledgements.
-
-## Project context
-
-Course: Translation Technology in the Age of AI (2026R1)  
-Department of Translation, The Chinese University of Hong Kong
